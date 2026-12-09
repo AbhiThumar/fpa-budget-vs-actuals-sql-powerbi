@@ -1,0 +1,14 @@
+step_no,step_label,step_type,amount,running_op,base_hidden,favourable,unfavourable
+0,"Budget Operating Profit",Start,11762600.0,11762600.0,0,0,0
+1,"Service Revenue",Revenue,379975.82,12142575.82,11762600.0,379975.82,0
+2,"Product Revenue",Revenue,-11417.4,12131158.42,12131158.42,0,11417.4
+3,"Fulfilment & Logistics",COGS,-134786.05,11996372.37,11996372.37,0,134786.05
+4,Materials,COGS,-550330.48,11446041.89,11446041.89,0,550330.48
+5,"Travel & Entertainment",Opex,570541.03,12016582.92,11446041.89,570541.03,0
+6,Uncategorised,Opex,-10113.52,12006469.4,12006469.4,0,10113.52
+7,"Facilities & Rent",Opex,-19322.48,11987146.92,11987146.92,0,19322.48
+8,"Salaries & Benefits",Opex,-159353.89,11827793.03,11827793.03,0,159353.89
+9,"Marketing & Advertising",Opex,-191067.25,11636725.78,11636725.78,0,191067.25
+10,"Professional Fees",Opex,-271987.85,11364737.93,11364737.93,0,271987.85
+11,"Software & IT",Opex,-368859.81,10995878.12,10995878.12,0,368859.81
+99,"Actual Operating Profit",End,10995878.12,10995878.12,0,0,0

@@ -1,0 +1,11 @@
+quarter,region,cost_center,category,actual,budget,variance_fav,rnk
+Q4,East,Operations,Materials,2448846.0,2191600.0,-257246.0,1
+Q3,South,Sales,"Product Revenue",2825269.0,3065800.0,-240531.0,2
+Q3,East,Operations,Materials,2171383.0,1931400.0,-239983.0,3
+Q2,South,Sales,"Product Revenue",2860834.0,3076200.0,-215366.0,4
+Q4,North,Sales,"Product Revenue",4248585.0,4348400.0,-99815.0,5
+Q3,West,Marketing,"Marketing & Advertising",349311.0,265300.0,-84011.0,6
+Q1,North,Sales,"Product Revenue",3496606.0,3574200.0,-77594.0,7
+Q4,East,Operations,"Fulfilment & Logistics",568687.0,503800.0,-64887.0,8
+Q4,South,Operations,Materials,1525779.0,1461100.0,-64679.0,9
+Q1,West,Sales,"Product Revenue",3869520.0,3931600.0,-62080.0,10

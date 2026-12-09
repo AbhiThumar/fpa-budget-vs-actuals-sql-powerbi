@@ -1,0 +1,30 @@
+fiscal_month,quarter,region,cost_center,category,actual_unbudgeted
+2025-04,Q2,East,IT,"Professional Fees",11381.75
+2025-04,Q2,North,IT,"Professional Fees",10662.53
+2025-04,Q2,South,IT,"Professional Fees",8089.81
+2025-04,Q2,West,IT,"Professional Fees",10037.8
+2025-05,Q2,East,IT,"Professional Fees",10361.2
+2025-05,Q2,North,IT,"Professional Fees",10644.16
+2025-05,Q2,South,Finance,Uncategorised,1578.76
+2025-05,Q2,South,IT,"Professional Fees",7837.8
+2025-05,Q2,West,IT,"Professional Fees",9896.02
+2025-06,Q2,East,IT,"Professional Fees",9971.62
+2025-06,Q2,North,IT,"Professional Fees",10606.15
+2025-06,Q2,South,IT,"Professional Fees",8197.36
+2025-06,Q2,West,IT,"Professional Fees",9723.98
+2025-07,Q3,East,IT,"Professional Fees",8993.24
+2025-07,Q3,North,IT,"Professional Fees",9171.21
+2025-07,Q3,South,IT,"Professional Fees",7237.83
+2025-07,Q3,West,IT,"Professional Fees",8173.48
+2025-08,Q3,East,IT,"Professional Fees",9540.02
+2025-08,Q3,North,IT,"Professional Fees",8055.6
+2025-08,Q3,South,IT,"Professional Fees",8081.65
+2025-08,Q3,West,IT,"Professional Fees",7872.18
+2025-09,Q3,East,IT,"Professional Fees",9450.56
+2025-09,Q3,North,IT,"Professional Fees",10374.7
+2025-09,Q3,South,IT,"Professional Fees",7263.73
+2025-09,Q3,West,Finance,Uncategorised,2845.84
+2025-09,Q3,West,IT,"Professional Fees",10106.57
+2025-11,Q4,East,Finance,Uncategorised,627.24
+2025-12,Q4,East,Finance,Uncategorised,588.98
+2025-12,Q4,West,Finance,Uncategorised,4472.7

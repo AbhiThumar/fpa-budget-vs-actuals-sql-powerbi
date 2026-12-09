@@ -1,0 +1,8 @@
+metric,value
+"Raw GL rows",6407
+"Duplicate rows removed",45
+"Raw GL total ($)",147970368.87
+"De-duplicated GL total ($)",147181238.72
+"GL entries resolved via account code (label unmapped)",392
+"GL entries left Uncategorised",6
+"Budget file total ($)",145677400.0

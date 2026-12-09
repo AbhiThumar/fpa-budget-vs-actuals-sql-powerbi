@@ -1,0 +1,5 @@
+check_name,fact_total,source_total,diff,status
+"Actuals reconciled to de-duplicated GL (cent exact)",147181238.72,147181238.72,0.0,PASS
+"Budget reconciled to source budget file (cent exact)",145677400.0,145677400.0,0.0,PASS
+"Waterfall bridge reconciles to Actual Operating Profit",10995878.12,10995878.12,0.0,PASS
+"Budget lines with zero actual (count)",0,0,0,INFO

@@ -1,0 +1,990 @@
+fiscal_month,quarter,region,cost_center,account_type,category,actual,budget
+2025-01,Q1,East,Operations,COGS,"Fulfilment & Logistics",139864.77,140300.0
+2025-01,Q1,East,Operations,COGS,Materials,571540.56,585300.0
+2025-01,Q1,East,Finance,Opex,"Facilities & Rent",17826.37,16500.0
+2025-01,Q1,East,Finance,Opex,"Professional Fees",27227.78,27500.0
+2025-01,Q1,East,Finance,Opex,"Salaries & Benefits",44640.34,44000.0
+2025-01,Q1,East,HR,Opex,"Professional Fees",8801.02,8800.0
+2025-01,Q1,East,HR,Opex,"Salaries & Benefits",38226.17,38500.0
+2025-01,Q1,East,IT,Opex,"Salaries & Benefits",77072.78,77000.0
+2025-01,Q1,East,IT,Opex,"Software & IT",60851.56,60500.0
+2025-01,Q1,East,Marketing,Opex,"Marketing & Advertising",89125.37,88400.0
+2025-01,Q1,East,Marketing,Opex,"Salaries & Benefits",65669.26,66000.0
+2025-01,Q1,East,Marketing,Opex,"Travel & Entertainment",6422.58,8800.0
+2025-01,Q1,East,Operations,Opex,"Facilities & Rent",47925.76,49500.0
+2025-01,Q1,East,Operations,Opex,"Salaries & Benefits",98247.81,99000.0
+2025-01,Q1,East,Operations,Opex,"Travel & Entertainment",8458.01,11000.0
+2025-01,Q1,East,Sales,Opex,"Salaries & Benefits",132165.69,132000.0
+2025-01,Q1,East,Sales,Opex,"Software & IT",13250.89,13200.0
+2025-01,Q1,East,Sales,Opex,"Travel & Entertainment",25933.87,33000.0
+2025-01,Q1,East,Sales,Revenue,"Product Revenue",1350106.68,1393500.0
+2025-01,Q1,East,Sales,Revenue,"Service Revenue",360268.08,360000.0
+2025-01,Q1,North,Operations,COGS,"Fulfilment & Logistics",110242.0,116900.0
+2025-01,Q1,North,Operations,COGS,Materials,461053.82,487700.0
+2025-01,Q1,North,Finance,Opex,"Facilities & Rent",16101.0,15000.0
+2025-01,Q1,North,Finance,Opex,"Professional Fees",24584.61,25000.0
+2025-01,Q1,North,Finance,Opex,"Salaries & Benefits",40292.12,40000.0
+2025-01,Q1,North,HR,Opex,"Professional Fees",8251.49,8000.0
+2025-01,Q1,North,HR,Opex,"Salaries & Benefits",35614.06,35000.0
+2025-01,Q1,North,IT,Opex,"Salaries & Benefits",70467.24,70000.0
+2025-01,Q1,North,IT,Opex,"Software & IT",55905.81,55000.0
+2025-01,Q1,North,Marketing,Opex,"Marketing & Advertising",80001.83,80400.0
+2025-01,Q1,North,Marketing,Opex,"Salaries & Benefits",61148.09,60000.0
+2025-01,Q1,North,Marketing,Opex,"Travel & Entertainment",5752.26,8000.0
+2025-01,Q1,North,Operations,Opex,"Facilities & Rent",44238.02,45000.0
+2025-01,Q1,North,Operations,Opex,"Salaries & Benefits",88290.65,90000.0
+2025-01,Q1,North,Operations,Opex,"Travel & Entertainment",7426.42,10000.0
+2025-01,Q1,North,Sales,Opex,"Salaries & Benefits",112674.4,120000.0
+2025-01,Q1,North,Sales,Opex,"Software & IT",12155.99,12000.0
+2025-01,Q1,North,Sales,Opex,"Travel & Entertainment",22836.94,30000.0
+2025-01,Q1,North,Sales,Revenue,"Product Revenue",1109709.16,1161300.0
+2025-01,Q1,North,Sales,Revenue,"Service Revenue",300156.0,300000.0
+2025-01,Q1,South,Operations,COGS,"Fulfilment & Logistics",93246.27,93500.0
+2025-01,Q1,South,Operations,COGS,Materials,394868.73,390200.0
+2025-01,Q1,South,Finance,Opex,"Facilities & Rent",12984.63,12800.0
+2025-01,Q1,South,Finance,Opex,"Professional Fees",20622.71,21200.0
+2025-01,Q1,South,Finance,Opex,"Salaries & Benefits",32119.9,34000.0
+2025-01,Q1,South,HR,Opex,"Professional Fees",6792.1,6800.0
+2025-01,Q1,South,HR,Opex,"Salaries & Benefits",30424.29,29800.0
+2025-01,Q1,South,IT,Opex,"Salaries & Benefits",56418.84,59500.0
+2025-01,Q1,South,IT,Opex,"Software & IT",46696.39,46800.0
+2025-01,Q1,South,Marketing,Opex,"Marketing & Advertising",67206.51,68300.0
+2025-01,Q1,South,Marketing,Opex,"Salaries & Benefits",51589.14,51000.0
+2025-01,Q1,South,Marketing,Opex,"Travel & Entertainment",5265.41,6800.0
+2025-01,Q1,South,Operations,Opex,"Facilities & Rent",38313.05,38200.0
+2025-01,Q1,South,Operations,Opex,"Salaries & Benefits",78259.52,76500.0
+2025-01,Q1,South,Operations,Opex,"Travel & Entertainment",6507.36,8500.0
+2025-01,Q1,South,Sales,Opex,"Salaries & Benefits",96933.9,102000.0
+2025-01,Q1,South,Sales,Opex,"Software & IT",10246.77,10200.0
+2025-01,Q1,South,Sales,Opex,"Travel & Entertainment",19058.72,25500.0
+2025-01,Q1,South,Sales,Revenue,"Product Revenue",925875.98,929000.0
+2025-01,Q1,South,Sales,Revenue,"Service Revenue",236051.43,240000.0
+2025-01,Q1,West,Operations,COGS,"Fulfilment & Logistics",127546.03,128600.0
+2025-01,Q1,West,Operations,COGS,Materials,536193.0,536500.0
+2025-01,Q1,West,Finance,Opex,"Facilities & Rent",15707.46,15000.0
+2025-01,Q1,West,Finance,Opex,"Professional Fees",25124.25,25000.0
+2025-01,Q1,West,Finance,Opex,"Salaries & Benefits",40333.19,40000.0
+2025-01,Q1,West,HR,Opex,"Professional Fees",7752.56,8000.0
+2025-01,Q1,West,HR,Opex,"Salaries & Benefits",35066.08,35000.0
+2025-01,Q1,West,IT,Opex,"Salaries & Benefits",70735.38,70000.0
+2025-01,Q1,West,IT,Opex,"Software & IT",57533.34,55000.0
+2025-01,Q1,West,Marketing,Opex,"Marketing & Advertising",84511.03,80400.0
+2025-01,Q1,West,Marketing,Opex,"Salaries & Benefits",58796.29,60000.0
+2025-01,Q1,West,Marketing,Opex,"Travel & Entertainment",6170.35,8000.0
+2025-01,Q1,West,Operations,Opex,"Facilities & Rent",45475.67,45000.0
+2025-01,Q1,West,Operations,Opex,"Salaries & Benefits",89183.21,90000.0
+2025-01,Q1,West,Operations,Opex,"Travel & Entertainment",7283.36,10000.0
+2025-01,Q1,West,Sales,Opex,"Salaries & Benefits",116585.49,120000.0
+2025-01,Q1,West,Sales,Opex,"Software & IT",11974.07,12000.0
+2025-01,Q1,West,Sales,Opex,"Travel & Entertainment",22573.56,30000.0
+2025-01,Q1,West,Sales,Revenue,"Product Revenue",1263458.84,1277400.0
+2025-01,Q1,West,Sales,Revenue,"Service Revenue",354538.13,330000.0
+2025-02,Q1,East,Operations,COGS,"Fulfilment & Logistics",148509.93,142800.0
+2025-02,Q1,East,Operations,COGS,Materials,589315.33,598300.0
+2025-02,Q1,East,Finance,Opex,"Facilities & Rent",16790.4,16500.0
+2025-02,Q1,East,Finance,Opex,"Professional Fees",27120.38,27500.0
+2025-02,Q1,East,Finance,Opex,"Salaries & Benefits",45952.01,44000.0
+2025-02,Q1,East,HR,Opex,"Professional Fees",8762.23,8800.0
+2025-02,Q1,East,HR,Opex,"Salaries & Benefits",39774.41,38500.0
+2025-02,Q1,East,IT,Opex,"Salaries & Benefits",75554.02,77000.0
+2025-02,Q1,East,IT,Opex,"Software & IT",59837.86,60500.0
+2025-02,Q1,East,Marketing,Opex,"Marketing & Advertising",91817.35,90400.0
+2025-02,Q1,East,Marketing,Opex,"Salaries & Benefits",66826.84,66000.0
+2025-02,Q1,East,Marketing,Opex,"Travel & Entertainment",6535.87,8800.0
+2025-02,Q1,East,Operations,Opex,"Facilities & Rent",50732.44,49500.0
+2025-02,Q1,East,Operations,Opex,"Salaries & Benefits",103819.82,99000.0
+2025-02,Q1,East,Operations,Opex,"Travel & Entertainment",8266.84,11000.0
+2025-02,Q1,East,Sales,Opex,"Salaries & Benefits",131619.47,132000.0
+2025-02,Q1,East,Sales,Opex,"Software & IT",13942.54,13200.0
+2025-02,Q1,East,Sales,Opex,"Travel & Entertainment",25595.72,33000.0
+2025-02,Q1,East,Sales,Revenue,"Product Revenue",1431997.25,1424500.0
+2025-02,Q1,East,Sales,Revenue,"Service Revenue",364052.06,360000.0
+2025-02,Q1,North,Operations,COGS,"Fulfilment & Logistics",116029.19,119000.0
+2025-02,Q1,North,Operations,COGS,Materials,468012.22,498600.0
+2025-02,Q1,North,Finance,Opex,"Facilities & Rent",15114.13,15000.0
+2025-02,Q1,North,Finance,Opex,"Professional Fees",24298.91,25000.0
+2025-02,Q1,North,Finance,Opex,"Salaries & Benefits",39773.71,40000.0
+2025-02,Q1,North,HR,Opex,"Professional Fees",7816.86,8000.0
+2025-02,Q1,North,HR,Opex,"Salaries & Benefits",35560.25,35000.0
+2025-02,Q1,North,IT,Opex,"Salaries & Benefits",71355.25,70000.0
+2025-02,Q1,North,IT,Opex,"Software & IT",55186.68,55000.0
+2025-02,Q1,North,Marketing,Opex,"Marketing & Advertising",81881.25,82200.0
+2025-02,Q1,North,Marketing,Opex,"Salaries & Benefits",58662.43,60000.0
+2025-02,Q1,North,Marketing,Opex,"Travel & Entertainment",6116.85,8000.0
+2025-02,Q1,North,Operations,Opex,"Facilities & Rent",45615.03,45000.0
+2025-02,Q1,North,Operations,Opex,"Salaries & Benefits",91776.48,90000.0
+2025-02,Q1,North,Operations,Opex,"Travel & Entertainment",7476.3,10000.0
+2025-02,Q1,North,Sales,Opex,"Salaries & Benefits",125440.07,120000.0
+2025-02,Q1,North,Sales,Opex,"Software & IT",12062.14,12000.0
+2025-02,Q1,North,Sales,Opex,"Travel & Entertainment",22588.09,30000.0
+2025-02,Q1,North,Sales,Revenue,"Product Revenue",1147187.15,1187100.0
+2025-02,Q1,North,Sales,Revenue,"Service Revenue",297602.56,300000.0
+2025-02,Q1,South,Operations,COGS,"Fulfilment & Logistics",96518.94,95200.0
+2025-02,Q1,South,Operations,COGS,Materials,394295.5,398900.0
+2025-02,Q1,South,Finance,Opex,"Facilities & Rent",13212.69,12800.0
+2025-02,Q1,South,Finance,Opex,"Professional Fees",20691.54,21200.0
+2025-02,Q1,South,Finance,Opex,"Salaries & Benefits",31829.51,34000.0
+2025-02,Q1,South,HR,Opex,"Professional Fees",7020.02,6800.0
+2025-02,Q1,South,HR,Opex,"Salaries & Benefits",29598.81,29800.0
+2025-02,Q1,South,IT,Opex,"Salaries & Benefits",60279.01,59500.0
+2025-02,Q1,South,IT,Opex,"Software & IT",48317.34,46800.0
+2025-02,Q1,South,Marketing,Opex,"Marketing & Advertising",68178.15,69900.0
+2025-02,Q1,South,Marketing,Opex,"Salaries & Benefits",49282.43,51000.0
+2025-02,Q1,South,Marketing,Opex,"Travel & Entertainment",5176.86,6800.0
+2025-02,Q1,South,Operations,Opex,"Facilities & Rent",38378.28,38200.0
+2025-02,Q1,South,Operations,Opex,"Salaries & Benefits",77480.56,76500.0
+2025-02,Q1,South,Operations,Opex,"Travel & Entertainment",6390.53,8500.0
+2025-02,Q1,South,Sales,Opex,"Salaries & Benefits",100967.94,102000.0
+2025-02,Q1,South,Sales,Opex,"Software & IT",10399.95,10200.0
+2025-02,Q1,South,Sales,Opex,"Travel & Entertainment",19479.87,25500.0
+2025-02,Q1,South,Sales,Revenue,"Product Revenue",943280.87,949700.0
+2025-02,Q1,South,Sales,Revenue,"Service Revenue",246779.33,240000.0
+2025-02,Q1,West,Operations,COGS,"Fulfilment & Logistics",127074.23,130900.0
+2025-02,Q1,West,Operations,COGS,Materials,529971.92,548400.0
+2025-02,Q1,West,Finance,Opex,"Facilities & Rent",14890.16,15000.0
+2025-02,Q1,West,Finance,Opex,"Professional Fees",25172.09,25000.0
+2025-02,Q1,West,Finance,Opex,"Salaries & Benefits",38829.54,40000.0
+2025-02,Q1,West,HR,Opex,"Professional Fees",8126.04,8000.0
+2025-02,Q1,West,HR,Opex,"Salaries & Benefits",33778.59,35000.0
+2025-02,Q1,West,IT,Opex,"Salaries & Benefits",70923.23,70000.0
+2025-02,Q1,West,IT,Opex,"Software & IT",55149.1,55000.0
+2025-02,Q1,West,Marketing,Opex,"Marketing & Advertising",81007.44,82200.0
+2025-02,Q1,West,Marketing,Opex,"Salaries & Benefits",58762.9,60000.0
+2025-02,Q1,West,Marketing,Opex,"Travel & Entertainment",5852.58,8000.0
+2025-02,Q1,West,Operations,Opex,"Facilities & Rent",45165.24,45000.0
+2025-02,Q1,West,Operations,Opex,"Salaries & Benefits",88664.46,90000.0
+2025-02,Q1,West,Operations,Opex,"Travel & Entertainment",7527.48,10000.0
+2025-02,Q1,West,Sales,Opex,"Salaries & Benefits",118137.15,120000.0
+2025-02,Q1,West,Sales,Opex,"Software & IT",12210.68,12000.0
+2025-02,Q1,West,Sales,Opex,"Travel & Entertainment",22037.48,30000.0
+2025-02,Q1,West,Sales,Revenue,"Product Revenue",1261422.67,1305800.0
+2025-02,Q1,West,Sales,Revenue,"Service Revenue",351743.89,330000.0
+2025-03,Q1,East,Operations,COGS,"Fulfilment & Logistics",157992.97,146500.0
+2025-03,Q1,East,Operations,COGS,Materials,606870.9,617800.0
+2025-03,Q1,East,Finance,Opex,"Facilities & Rent",17028.13,16500.0
+2025-03,Q1,East,Finance,Opex,"Professional Fees",27052.44,27500.0
+2025-03,Q1,East,Finance,Opex,"Salaries & Benefits",44053.83,44000.0
+2025-03,Q1,East,HR,Opex,"Professional Fees",8750.13,8800.0
+2025-03,Q1,East,HR,Opex,"Salaries & Benefits",37792.21,38500.0
+2025-03,Q1,East,IT,Opex,"Salaries & Benefits",78501.21,77000.0
+2025-03,Q1,East,IT,Opex,"Software & IT",62015.15,60500.0
+2025-03,Q1,East,Marketing,Opex,"Marketing & Advertising",95538.04,93300.0
+2025-03,Q1,East,Marketing,Opex,"Salaries & Benefits",65668.31,66000.0
+2025-03,Q1,East,Marketing,Opex,"Travel & Entertainment",6748.82,8800.0
+2025-03,Q1,East,Operations,Opex,"Facilities & Rent",52040.61,49500.0
+2025-03,Q1,East,Operations,Opex,"Salaries & Benefits",98948.91,99000.0
+2025-03,Q1,East,Operations,Opex,"Travel & Entertainment",8234.41,11000.0
+2025-03,Q1,East,Sales,Opex,"Salaries & Benefits",133306.2,132000.0
+2025-03,Q1,East,Sales,Opex,"Software & IT",13022.44,13200.0
+2025-03,Q1,East,Sales,Opex,"Travel & Entertainment",24958.88,33000.0
+2025-03,Q1,East,Sales,Revenue,"Product Revenue",1509564.65,1471000.0
+2025-03,Q1,East,Sales,Revenue,"Service Revenue",365432.97,360000.0
+2025-03,Q1,North,Operations,COGS,"Fulfilment & Logistics",117892.95,122100.0
+2025-03,Q1,North,Operations,COGS,Materials,531949.64,514800.0
+2025-03,Q1,North,Finance,Opex,"Facilities & Rent",14555.29,15000.0
+2025-03,Q1,North,Finance,Opex,"Professional Fees",24426.77,25000.0
+2025-03,Q1,North,Finance,Opex,"Salaries & Benefits",39141.19,40000.0
+2025-03,Q1,North,HR,Opex,"Professional Fees",8010.53,8000.0
+2025-03,Q1,North,HR,Opex,"Salaries & Benefits",36179.75,35000.0
+2025-03,Q1,North,IT,Opex,"Salaries & Benefits",65658.91,70000.0
+2025-03,Q1,North,IT,Opex,"Software & IT",55289.03,55000.0
+2025-03,Q1,North,Marketing,Opex,"Marketing & Advertising",89515.54,84900.0
+2025-03,Q1,North,Marketing,Opex,"Salaries & Benefits",56381.28,60000.0
+2025-03,Q1,North,Marketing,Opex,"Travel & Entertainment",6269.64,8000.0
+2025-03,Q1,North,Operations,Opex,"Facilities & Rent",43715.57,45000.0
+2025-03,Q1,North,Operations,Opex,"Salaries & Benefits",89873.57,90000.0
+2025-03,Q1,North,Operations,Opex,"Travel & Entertainment",7494.44,10000.0
+2025-03,Q1,North,Sales,Opex,"Salaries & Benefits",121841.18,120000.0
+2025-03,Q1,North,Sales,Opex,"Software & IT",12252.98,12000.0
+2025-03,Q1,North,Sales,Opex,"Travel & Entertainment",22822.6,30000.0
+2025-03,Q1,North,Sales,Revenue,"Product Revenue",1239709.4,1225800.0
+2025-03,Q1,North,Sales,Revenue,"Service Revenue",302906.51,300000.0
+2025-03,Q1,South,Operations,COGS,"Fulfilment & Logistics",99110.59,97600.0
+2025-03,Q1,South,Operations,COGS,Materials,418228.29,411900.0
+2025-03,Q1,South,Finance,Opex,"Facilities & Rent",13046.54,12800.0
+2025-03,Q1,South,Finance,Opex,"Professional Fees",21584.08,21200.0
+2025-03,Q1,South,Finance,Opex,"Salaries & Benefits",33245.13,34000.0
+2025-03,Q1,South,HR,Opex,"Professional Fees",6960.71,6800.0
+2025-03,Q1,South,HR,Opex,"Salaries & Benefits",29515.62,29800.0
+2025-03,Q1,South,IT,Opex,"Salaries & Benefits",57929.23,59500.0
+2025-03,Q1,South,IT,Opex,"Software & IT",47008.59,46800.0
+2025-03,Q1,South,Marketing,Opex,"Marketing & Advertising",74064.26,72100.0
+2025-03,Q1,South,Marketing,Opex,"Salaries & Benefits",50182.39,51000.0
+2025-03,Q1,South,Marketing,Opex,"Travel & Entertainment",5144.38,6800.0
+2025-03,Q1,South,Operations,Opex,"Facilities & Rent",38607.84,38200.0
+2025-03,Q1,South,Operations,Opex,"Salaries & Benefits",73973.11,76500.0
+2025-03,Q1,South,Operations,Opex,"Travel & Entertainment",6396.05,8500.0
+2025-03,Q1,South,Sales,Opex,"Salaries & Benefits",101833.15,102000.0
+2025-03,Q1,South,Sales,Opex,"Software & IT",9780.61,10200.0
+2025-03,Q1,South,Sales,Opex,"Travel & Entertainment",19366.93,25500.0
+2025-03,Q1,South,Sales,Revenue,"Product Revenue",991480.95,980600.0
+2025-03,Q1,South,Sales,Revenue,"Service Revenue",234818.43,240000.0
+2025-03,Q1,West,Operations,COGS,"Fulfilment & Logistics",136754.63,134300.0
+2025-03,Q1,West,Operations,COGS,Materials,557702.28,566300.0
+2025-03,Q1,West,Finance,Opex,"Facilities & Rent",15541.75,15000.0
+2025-03,Q1,West,Finance,Opex,"Professional Fees",25790.87,25000.0
+2025-03,Q1,West,Finance,Opex,"Salaries & Benefits",38907.14,40000.0
+2025-03,Q1,West,HR,Opex,"Professional Fees",8370.9,8000.0
+2025-03,Q1,West,HR,Opex,"Salaries & Benefits",34036.19,35000.0
+2025-03,Q1,West,IT,Opex,"Salaries & Benefits",69213.71,70000.0
+2025-03,Q1,West,IT,Opex,"Software & IT",54969.03,55000.0
+2025-03,Q1,West,Marketing,Opex,"Marketing & Advertising",84652.73,84900.0
+2025-03,Q1,West,Marketing,Opex,"Salaries & Benefits",61188.46,60000.0
+2025-03,Q1,West,Marketing,Opex,"Travel & Entertainment",6095.17,8000.0
+2025-03,Q1,West,Operations,Opex,"Facilities & Rent",45083.47,45000.0
+2025-03,Q1,West,Operations,Opex,"Salaries & Benefits",89772.85,90000.0
+2025-03,Q1,West,Operations,Opex,"Travel & Entertainment",7238.21,10000.0
+2025-03,Q1,West,Sales,Opex,"Salaries & Benefits",118509.6,120000.0
+2025-03,Q1,West,Sales,Opex,"Software & IT",12102.5,12000.0
+2025-03,Q1,West,Sales,Opex,"Travel & Entertainment",22341.2,30000.0
+2025-03,Q1,West,Sales,Revenue,"Product Revenue",1344638.37,1348400.0
+2025-03,Q1,West,Sales,Revenue,"Service Revenue",356426.67,330000.0
+2025-04,Q2,East,Operations,COGS,"Fulfilment & Logistics",149043.51,150200.0
+2025-04,Q2,East,Operations,COGS,Materials,631386.52,637300.0
+2025-04,Q2,East,Finance,Opex,"Facilities & Rent",16861.29,16500.0
+2025-04,Q2,East,Finance,Opex,"Professional Fees",28106.27,27500.0
+2025-04,Q2,East,Finance,Opex,"Salaries & Benefits",44484.38,44000.0
+2025-04,Q2,East,HR,Opex,"Professional Fees",8920.41,8800.0
+2025-04,Q2,East,HR,Opex,"Salaries & Benefits",38026.82,38500.0
+2025-04,Q2,East,IT,Opex,"Professional Fees",11381.75,0
+2025-04,Q2,East,IT,Opex,"Salaries & Benefits",81253.63,77000.0
+2025-04,Q2,East,IT,Opex,"Software & IT",72870.8,60500.0
+2025-04,Q2,East,Marketing,Opex,"Marketing & Advertising",93416.22,96300.0
+2025-04,Q2,East,Marketing,Opex,"Salaries & Benefits",66567.81,66000.0
+2025-04,Q2,East,Marketing,Opex,"Travel & Entertainment",6742.73,8800.0
+2025-04,Q2,East,Operations,Opex,"Facilities & Rent",51012.42,49500.0
+2025-04,Q2,East,Operations,Opex,"Salaries & Benefits",102145.97,99000.0
+2025-04,Q2,East,Operations,Opex,"Travel & Entertainment",8233.67,11000.0
+2025-04,Q2,East,Sales,Opex,"Salaries & Benefits",132585.72,132000.0
+2025-04,Q2,East,Sales,Opex,"Software & IT",13090.72,13200.0
+2025-04,Q2,East,Sales,Opex,"Travel & Entertainment",24819.91,33000.0
+2025-04,Q2,East,Sales,Revenue,"Product Revenue",1494116.45,1517400.0
+2025-04,Q2,East,Sales,Revenue,"Service Revenue",362385.32,360000.0
+2025-04,Q2,North,Operations,COGS,"Fulfilment & Logistics",129650.43,125200.0
+2025-04,Q2,North,Operations,COGS,Materials,536474.81,531100.0
+2025-04,Q2,North,Finance,Opex,"Facilities & Rent",15412.4,15000.0
+2025-04,Q2,North,Finance,Opex,"Professional Fees",24874.19,25000.0
+2025-04,Q2,North,Finance,Opex,"Salaries & Benefits",39575.2,40000.0
+2025-04,Q2,North,HR,Opex,"Professional Fees",8279.43,8000.0
+2025-04,Q2,North,HR,Opex,"Salaries & Benefits",35908.04,35000.0
+2025-04,Q2,North,IT,Opex,"Professional Fees",10662.53,0
+2025-04,Q2,North,IT,Opex,"Salaries & Benefits",68134.39,70000.0
+2025-04,Q2,North,IT,Opex,"Software & IT",64585.95,55000.0
+2025-04,Q2,North,Marketing,Opex,"Marketing & Advertising",86220.46,87500.0
+2025-04,Q2,North,Marketing,Opex,"Salaries & Benefits",59172.88,60000.0
+2025-04,Q2,North,Marketing,Opex,"Travel & Entertainment",6227.98,8000.0
+2025-04,Q2,North,Operations,Opex,"Facilities & Rent",46346.41,45000.0
+2025-04,Q2,North,Operations,Opex,"Salaries & Benefits",97847.63,90000.0
+2025-04,Q2,North,Operations,Opex,"Travel & Entertainment",7432.42,10000.0
+2025-04,Q2,North,Sales,Opex,"Salaries & Benefits",114693.52,120000.0
+2025-04,Q2,North,Sales,Opex,"Software & IT",12051.84,12000.0
+2025-04,Q2,North,Sales,Opex,"Travel & Entertainment",22308.02,30000.0
+2025-04,Q2,North,Sales,Revenue,"Product Revenue",1273367.55,1264500.0
+2025-04,Q2,North,Sales,Revenue,"Service Revenue",298443.33,300000.0
+2025-04,Q2,South,Operations,COGS,"Fulfilment & Logistics",94495.1,100100.0
+2025-04,Q2,South,Operations,COGS,Materials,401505.71,424900.0
+2025-04,Q2,South,Finance,Opex,"Facilities & Rent",12738.0,12800.0
+2025-04,Q2,South,Finance,Opex,"Professional Fees",21487.66,21200.0
+2025-04,Q2,South,Finance,Opex,"Salaries & Benefits",33356.89,34000.0
+2025-04,Q2,South,HR,Opex,"Professional Fees",6806.77,6800.0
+2025-04,Q2,South,HR,Opex,"Salaries & Benefits",28696.84,29800.0
+2025-04,Q2,South,IT,Opex,"Professional Fees",8089.81,0
+2025-04,Q2,South,IT,Opex,"Salaries & Benefits",57999.73,59500.0
+2025-04,Q2,South,IT,Opex,"Software & IT",55604.53,46800.0
+2025-04,Q2,South,Marketing,Opex,"Marketing & Advertising",75821.51,74400.0
+2025-04,Q2,South,Marketing,Opex,"Salaries & Benefits",51409.71,51000.0
+2025-04,Q2,South,Marketing,Opex,"Travel & Entertainment",5095.12,6800.0
+2025-04,Q2,South,Operations,Opex,"Facilities & Rent",37423.0,38200.0
+2025-04,Q2,South,Operations,Opex,"Salaries & Benefits",78042.49,76500.0
+2025-04,Q2,South,Operations,Opex,"Travel & Entertainment",6304.94,8500.0
+2025-04,Q2,South,Sales,Opex,"Salaries & Benefits",102911.22,102000.0
+2025-04,Q2,South,Sales,Opex,"Software & IT",9990.46,10200.0
+2025-04,Q2,South,Sales,Opex,"Travel & Entertainment",19104.64,25500.0
+2025-04,Q2,South,Sales,Revenue,"Product Revenue",946281.27,1011600.0
+2025-04,Q2,South,Sales,Revenue,"Service Revenue",243469.75,240000.0
+2025-04,Q2,West,Operations,COGS,"Fulfilment & Logistics",145282.49,137700.0
+2025-04,Q2,West,Operations,COGS,Materials,601493.11,584200.0
+2025-04,Q2,West,Finance,Opex,"Facilities & Rent",15058.88,15000.0
+2025-04,Q2,West,Finance,Opex,"Professional Fees",24849.47,25000.0
+2025-04,Q2,West,Finance,Opex,"Salaries & Benefits",40690.29,40000.0
+2025-04,Q2,West,HR,Opex,"Professional Fees",7908.92,8000.0
+2025-04,Q2,West,HR,Opex,"Salaries & Benefits",35613.02,35000.0
+2025-04,Q2,West,IT,Opex,"Professional Fees",10037.8,0
+2025-04,Q2,West,IT,Opex,"Salaries & Benefits",67880.41,70000.0
+2025-04,Q2,West,IT,Opex,"Software & IT",64020.95,55000.0
+2025-04,Q2,West,Marketing,Opex,"Marketing & Advertising",86954.87,87500.0
+2025-04,Q2,West,Marketing,Opex,"Salaries & Benefits",61882.92,60000.0
+2025-04,Q2,West,Marketing,Opex,"Travel & Entertainment",5651.69,8000.0
+2025-04,Q2,West,Operations,Opex,"Facilities & Rent",45127.15,45000.0
+2025-04,Q2,West,Operations,Opex,"Salaries & Benefits",95645.71,90000.0
+2025-04,Q2,West,Operations,Opex,"Travel & Entertainment",7647.07,10000.0
+2025-04,Q2,West,Sales,Opex,"Salaries & Benefits",119421.59,120000.0
+2025-04,Q2,West,Sales,Opex,"Software & IT",12229.35,12000.0
+2025-04,Q2,West,Sales,Opex,"Travel & Entertainment",23643.07,30000.0
+2025-04,Q2,West,Sales,Revenue,"Product Revenue",1434087.95,1391000.0
+2025-04,Q2,West,Sales,Revenue,"Service Revenue",366133.36,330000.0
+2025-05,Q2,East,Operations,COGS,"Fulfilment & Logistics",157172.18,152700.0
+2025-05,Q2,East,Operations,COGS,Materials,628206.32,650300.0
+2025-05,Q2,East,Finance,Opex,"Facilities & Rent",15608.94,16500.0
+2025-05,Q2,East,Finance,Opex,"Professional Fees",26922.93,27500.0
+2025-05,Q2,East,Finance,Opex,"Salaries & Benefits",43706.12,44000.0
+2025-05,Q2,East,HR,Opex,"Professional Fees",8333.36,8800.0
+2025-05,Q2,East,HR,Opex,"Salaries & Benefits",38992.15,38500.0
+2025-05,Q2,East,IT,Opex,"Professional Fees",10361.2,0
+2025-05,Q2,East,IT,Opex,"Salaries & Benefits",78534.41,77000.0
+2025-05,Q2,East,IT,Opex,"Software & IT",72939.32,60500.0
+2025-05,Q2,East,Marketing,Opex,"Marketing & Advertising",98196.72,98300.0
+2025-05,Q2,East,Marketing,Opex,"Salaries & Benefits",64562.12,66000.0
+2025-05,Q2,East,Marketing,Opex,"Travel & Entertainment",6721.77,8800.0
+2025-05,Q2,East,Operations,Opex,"Facilities & Rent",49126.06,49500.0
+2025-05,Q2,East,Operations,Opex,"Salaries & Benefits",105842.17,99000.0
+2025-05,Q2,East,Operations,Opex,"Travel & Entertainment",8117.15,11000.0
+2025-05,Q2,East,Sales,Opex,"Salaries & Benefits",135400.0,132000.0
+2025-05,Q2,East,Sales,Opex,"Software & IT",13142.4,13200.0
+2025-05,Q2,East,Sales,Opex,"Travel & Entertainment",24877.42,33000.0
+2025-05,Q2,East,Sales,Revenue,"Product Revenue",1539030.15,1548400.0
+2025-05,Q2,East,Sales,Revenue,"Service Revenue",367318.01,360000.0
+2025-05,Q2,North,Operations,COGS,"Fulfilment & Logistics",130585.2,127200.0
+2025-05,Q2,North,Operations,COGS,Materials,530040.17,541900.0
+2025-05,Q2,North,Finance,Opex,"Facilities & Rent",14999.79,15000.0
+2025-05,Q2,North,Finance,Opex,"Professional Fees",23420.58,25000.0
+2025-05,Q2,North,Finance,Opex,"Salaries & Benefits",39338.44,40000.0
+2025-05,Q2,North,HR,Opex,"Professional Fees",7784.53,8000.0
+2025-05,Q2,North,HR,Opex,"Salaries & Benefits",36079.42,35000.0
+2025-05,Q2,North,IT,Opex,"Professional Fees",10644.16,0
+2025-05,Q2,North,IT,Opex,"Salaries & Benefits",70424.67,70000.0
+2025-05,Q2,North,IT,Opex,"Software & IT",60198.65,55000.0
+2025-05,Q2,North,Marketing,Opex,"Marketing & Advertising",90788.7,89300.0
+2025-05,Q2,North,Marketing,Opex,"Salaries & Benefits",62792.21,60000.0
+2025-05,Q2,North,Marketing,Opex,"Travel & Entertainment",5753.38,8000.0
+2025-05,Q2,North,Operations,Opex,"Facilities & Rent",44443.41,45000.0
+2025-05,Q2,North,Operations,Opex,"Salaries & Benefits",94398.31,90000.0
+2025-05,Q2,North,Operations,Opex,"Travel & Entertainment",7441.42,10000.0
+2025-05,Q2,North,Sales,Opex,"Salaries & Benefits",123396.23,120000.0
+2025-05,Q2,North,Sales,Opex,"Software & IT",12188.7,12000.0
+2025-05,Q2,North,Sales,Opex,"Travel & Entertainment",21594.74,30000.0
+2025-05,Q2,North,Sales,Revenue,"Product Revenue",1307314.55,1290300.0
+2025-05,Q2,North,Sales,Revenue,"Service Revenue",305342.14,300000.0
+2025-05,Q2,South,Operations,COGS,"Fulfilment & Logistics",96703.12,101800.0
+2025-05,Q2,South,Operations,COGS,Materials,419735.38,433600.0
+2025-05,Q2,South,Finance,Opex,"Facilities & Rent",12516.07,12800.0
+2025-05,Q2,South,Finance,Opex,"Professional Fees",21765.75,21200.0
+2025-05,Q2,South,Finance,Opex,"Salaries & Benefits",34148.73,34000.0
+2025-05,Q2,South,Finance,Opex,Uncategorised,1578.76,0
+2025-05,Q2,South,HR,Opex,"Professional Fees",6627.75,6800.0
+2025-05,Q2,South,HR,Opex,"Salaries & Benefits",29293.78,29800.0
+2025-05,Q2,South,IT,Opex,"Professional Fees",7837.8,0
+2025-05,Q2,South,IT,Opex,"Salaries & Benefits",55972.17,59500.0
+2025-05,Q2,South,IT,Opex,"Software & IT",54657.09,46800.0
+2025-05,Q2,South,Marketing,Opex,"Marketing & Advertising",74225.74,75900.0
+2025-05,Q2,South,Marketing,Opex,"Salaries & Benefits",51035.85,51000.0
+2025-05,Q2,South,Marketing,Opex,"Travel & Entertainment",5038.83,6800.0
+2025-05,Q2,South,Operations,Opex,"Facilities & Rent",38570.74,38200.0
+2025-05,Q2,South,Operations,Opex,"Salaries & Benefits",81712.56,76500.0
+2025-05,Q2,South,Operations,Opex,"Travel & Entertainment",6220.62,8500.0
+2025-05,Q2,South,Sales,Opex,"Salaries & Benefits",106183.99,102000.0
+2025-05,Q2,South,Sales,Opex,"Software & IT",10055.36,10200.0
+2025-05,Q2,South,Sales,Opex,"Travel & Entertainment",19846.09,25500.0
+2025-05,Q2,South,Sales,Revenue,"Product Revenue",980330.33,1032300.0
+2025-05,Q2,South,Sales,Revenue,"Service Revenue",244099.0,240000.0
+2025-05,Q2,West,Operations,COGS,"Fulfilment & Logistics",147152.09,140000.0
+2025-05,Q2,West,Operations,COGS,Materials,602038.33,596100.0
+2025-05,Q2,West,Finance,Opex,"Facilities & Rent",14995.61,15000.0
+2025-05,Q2,West,Finance,Opex,"Professional Fees",25087.25,25000.0
+2025-05,Q2,West,Finance,Opex,"Salaries & Benefits",40514.4,40000.0
+2025-05,Q2,West,HR,Opex,"Professional Fees",7829.55,8000.0
+2025-05,Q2,West,HR,Opex,"Salaries & Benefits",34907.0,35000.0
+2025-05,Q2,West,IT,Opex,"Professional Fees",9896.02,0
+2025-05,Q2,West,IT,Opex,"Salaries & Benefits",71145.41,70000.0
+2025-05,Q2,West,IT,Opex,"Software & IT",64253.66,55000.0
+2025-05,Q2,West,Marketing,Opex,"Marketing & Advertising",91987.41,89300.0
+2025-05,Q2,West,Marketing,Opex,"Salaries & Benefits",61834.78,60000.0
+2025-05,Q2,West,Marketing,Opex,"Travel & Entertainment",5968.17,8000.0
+2025-05,Q2,West,Operations,Opex,"Facilities & Rent",43774.58,45000.0
+2025-05,Q2,West,Operations,Opex,"Salaries & Benefits",91906.88,90000.0
+2025-05,Q2,West,Operations,Opex,"Travel & Entertainment",7423.57,10000.0
+2025-05,Q2,West,Sales,Opex,"Salaries & Benefits",115260.07,120000.0
+2025-05,Q2,West,Sales,Opex,"Software & IT",11658.31,12000.0
+2025-05,Q2,West,Sales,Opex,"Travel & Entertainment",22197.73,30000.0
+2025-05,Q2,West,Sales,Revenue,"Product Revenue",1434671.1,1419400.0
+2025-05,Q2,West,Sales,Revenue,"Service Revenue",365439.13,330000.0
+2025-06,Q2,East,Operations,COGS,"Fulfilment & Logistics",148623.73,152700.0
+2025-06,Q2,East,Operations,COGS,Materials,660332.38,650300.0
+2025-06,Q2,East,Finance,Opex,"Facilities & Rent",16631.58,16500.0
+2025-06,Q2,East,Finance,Opex,"Professional Fees",26837.15,27500.0
+2025-06,Q2,East,Finance,Opex,"Salaries & Benefits",44433.17,44000.0
+2025-06,Q2,East,HR,Opex,"Professional Fees",8634.91,8800.0
+2025-06,Q2,East,HR,Opex,"Salaries & Benefits",37948.51,38500.0
+2025-06,Q2,East,IT,Opex,"Professional Fees",9971.62,0
+2025-06,Q2,East,IT,Opex,"Salaries & Benefits",77188.45,77000.0
+2025-06,Q2,East,IT,Opex,"Software & IT",71315.0,60500.0
+2025-06,Q2,East,Marketing,Opex,"Marketing & Advertising",98610.14,98300.0
+2025-06,Q2,East,Marketing,Opex,"Salaries & Benefits",64970.75,66000.0
+2025-06,Q2,East,Marketing,Opex,"Travel & Entertainment",6375.79,8800.0
+2025-06,Q2,East,Operations,Opex,"Facilities & Rent",50374.23,49500.0
+2025-06,Q2,East,Operations,Opex,"Salaries & Benefits",103431.28,99000.0
+2025-06,Q2,East,Operations,Opex,"Travel & Entertainment",8490.46,11000.0
+2025-06,Q2,East,Sales,Opex,"Salaries & Benefits",133472.13,132000.0
+2025-06,Q2,East,Sales,Opex,"Software & IT",13494.03,13200.0
+2025-06,Q2,East,Sales,Opex,"Travel & Entertainment",24767.86,33000.0
+2025-06,Q2,East,Sales,Revenue,"Product Revenue",1587791.56,1548400.0
+2025-06,Q2,East,Sales,Revenue,"Service Revenue",355305.29,360000.0
+2025-06,Q2,North,Operations,COGS,"Fulfilment & Logistics",126120.35,127200.0
+2025-06,Q2,North,Operations,COGS,Materials,549653.13,541900.0
+2025-06,Q2,North,Finance,Opex,"Facilities & Rent",15033.39,15000.0
+2025-06,Q2,North,Finance,Opex,"Professional Fees",24756.42,25000.0
+2025-06,Q2,North,Finance,Opex,"Salaries & Benefits",38179.57,40000.0
+2025-06,Q2,North,HR,Opex,"Professional Fees",8176.32,8000.0
+2025-06,Q2,North,HR,Opex,"Salaries & Benefits",35305.76,35000.0
+2025-06,Q2,North,IT,Opex,"Professional Fees",10606.15,0
+2025-06,Q2,North,IT,Opex,"Salaries & Benefits",70342.91,70000.0
+2025-06,Q2,North,IT,Opex,"Software & IT",66603.33,55000.0
+2025-06,Q2,North,Marketing,Opex,"Marketing & Advertising",87185.7,89300.0
+2025-06,Q2,North,Marketing,Opex,"Salaries & Benefits",59485.34,60000.0
+2025-06,Q2,North,Marketing,Opex,"Travel & Entertainment",5739.11,8000.0
+2025-06,Q2,North,Operations,Opex,"Facilities & Rent",45959.37,45000.0
+2025-06,Q2,North,Operations,Opex,"Salaries & Benefits",99946.82,90000.0
+2025-06,Q2,North,Operations,Opex,"Travel & Entertainment",7477.18,10000.0
+2025-06,Q2,North,Sales,Opex,"Salaries & Benefits",122362.14,120000.0
+2025-06,Q2,North,Sales,Opex,"Software & IT",11746.08,12000.0
+2025-06,Q2,North,Sales,Opex,"Travel & Entertainment",23035.74,30000.0
+2025-06,Q2,North,Sales,Revenue,"Product Revenue",1290210.79,1290300.0
+2025-06,Q2,North,Sales,Revenue,"Service Revenue",293634.57,300000.0
+2025-06,Q2,South,Operations,COGS,"Fulfilment & Logistics",93112.71,101800.0
+2025-06,Q2,South,Operations,COGS,Materials,399376.44,433600.0
+2025-06,Q2,South,Finance,Opex,"Facilities & Rent",12583.51,12800.0
+2025-06,Q2,South,Finance,Opex,"Professional Fees",21171.71,21200.0
+2025-06,Q2,South,Finance,Opex,"Salaries & Benefits",35565.2,34000.0
+2025-06,Q2,South,HR,Opex,"Professional Fees",6463.07,6800.0
+2025-06,Q2,South,HR,Opex,"Salaries & Benefits",29224.02,29800.0
+2025-06,Q2,South,IT,Opex,"Professional Fees",8197.36,0
+2025-06,Q2,South,IT,Opex,"Salaries & Benefits",59928.37,59500.0
+2025-06,Q2,South,IT,Opex,"Software & IT",56204.54,46800.0
+2025-06,Q2,South,Marketing,Opex,"Marketing & Advertising",79537.6,75900.0
+2025-06,Q2,South,Marketing,Opex,"Salaries & Benefits",52928.05,51000.0
+2025-06,Q2,South,Marketing,Opex,"Travel & Entertainment",5061.53,6800.0
+2025-06,Q2,South,Operations,Opex,"Facilities & Rent",36530.6,38200.0
+2025-06,Q2,South,Operations,Opex,"Salaries & Benefits",80918.84,76500.0
+2025-06,Q2,South,Operations,Opex,"Travel & Entertainment",6558.38,8500.0
+2025-06,Q2,South,Sales,Opex,"Salaries & Benefits",105743.04,102000.0
+2025-06,Q2,South,Sales,Opex,"Software & IT",10575.72,10200.0
+2025-06,Q2,South,Sales,Opex,"Travel & Entertainment",19273.97,25500.0
+2025-06,Q2,South,Sales,Revenue,"Product Revenue",934222.84,1032300.0
+2025-06,Q2,South,Sales,Revenue,"Service Revenue",240743.91,240000.0
+2025-06,Q2,West,Operations,COGS,"Fulfilment & Logistics",145913.53,140000.0
+2025-06,Q2,West,Operations,COGS,Materials,601415.48,596100.0
+2025-06,Q2,West,Finance,Opex,"Facilities & Rent",15030.69,15000.0
+2025-06,Q2,West,Finance,Opex,"Professional Fees",24887.21,25000.0
+2025-06,Q2,West,Finance,Opex,"Salaries & Benefits",39046.56,40000.0
+2025-06,Q2,West,HR,Opex,"Professional Fees",8116.93,8000.0
+2025-06,Q2,West,HR,Opex,"Salaries & Benefits",35222.75,35000.0
+2025-06,Q2,West,IT,Opex,"Professional Fees",9723.98,0
+2025-06,Q2,West,IT,Opex,"Salaries & Benefits",69262.05,70000.0
+2025-06,Q2,West,IT,Opex,"Software & IT",66141.63,55000.0
+2025-06,Q2,West,Marketing,Opex,"Marketing & Advertising",90539.54,89300.0
+2025-06,Q2,West,Marketing,Opex,"Salaries & Benefits",58558.57,60000.0
+2025-06,Q2,West,Marketing,Opex,"Travel & Entertainment",6149.62,8000.0
+2025-06,Q2,West,Operations,Opex,"Facilities & Rent",43678.99,45000.0
+2025-06,Q2,West,Operations,Opex,"Salaries & Benefits",93126.96,90000.0
+2025-06,Q2,West,Operations,Opex,"Travel & Entertainment",7630.16,10000.0
+2025-06,Q2,West,Sales,Opex,"Salaries & Benefits",120898.74,120000.0
+2025-06,Q2,West,Sales,Opex,"Software & IT",12007.35,12000.0
+2025-06,Q2,West,Sales,Opex,"Travel & Entertainment",22387.02,30000.0
+2025-06,Q2,West,Sales,Revenue,"Product Revenue",1446692.69,1419400.0
+2025-06,Q2,West,Sales,Revenue,"Service Revenue",360113.04,330000.0
+2025-07,Q3,East,Operations,COGS,"Fulfilment & Logistics",154902.82,149000.0
+2025-07,Q3,East,Operations,COGS,Materials,734795.1,630800.0
+2025-07,Q3,East,Finance,Opex,"Facilities & Rent",16166.28,16500.0
+2025-07,Q3,East,Finance,Opex,"Professional Fees",27968.22,27500.0
+2025-07,Q3,East,Finance,Opex,"Salaries & Benefits",43436.19,44000.0
+2025-07,Q3,East,HR,Opex,"Professional Fees",8837.5,8800.0
+2025-07,Q3,East,HR,Opex,"Salaries & Benefits",37641.95,38500.0
+2025-07,Q3,East,IT,Opex,"Professional Fees",8993.24,0
+2025-07,Q3,East,IT,Opex,"Salaries & Benefits",75695.42,77000.0
+2025-07,Q3,East,IT,Opex,"Software & IT",74125.87,60500.0
+2025-07,Q3,East,Marketing,Opex,"Marketing & Advertising",91802.14,95300.0
+2025-07,Q3,East,Marketing,Opex,"Salaries & Benefits",66383.36,66000.0
+2025-07,Q3,East,Marketing,Opex,"Travel & Entertainment",6508.61,8800.0
+2025-07,Q3,East,Operations,Opex,"Facilities & Rent",50988.9,49500.0
+2025-07,Q3,East,Operations,Opex,"Salaries & Benefits",109159.62,99000.0
+2025-07,Q3,East,Operations,Opex,"Travel & Entertainment",8531.8,11000.0
+2025-07,Q3,East,Sales,Opex,"Salaries & Benefits",133728.13,132000.0
+2025-07,Q3,East,Sales,Opex,"Software & IT",13516.43,13200.0
+2025-07,Q3,East,Sales,Opex,"Travel & Entertainment",24713.13,33000.0
+2025-07,Q3,East,Sales,Revenue,"Product Revenue",1611042.32,1501900.0
+2025-07,Q3,East,Sales,Revenue,"Service Revenue",349534.98,360000.0
+2025-07,Q3,North,Operations,COGS,"Fulfilment & Logistics",124425.92,124100.0
+2025-07,Q3,North,Operations,COGS,Materials,562836.09,525700.0
+2025-07,Q3,North,Finance,Opex,"Facilities & Rent",15441.82,15000.0
+2025-07,Q3,North,Finance,Opex,"Professional Fees",24826.38,25000.0
+2025-07,Q3,North,Finance,Opex,"Salaries & Benefits",37666.03,40000.0
+2025-07,Q3,North,HR,Opex,"Professional Fees",7647.85,8000.0
+2025-07,Q3,North,HR,Opex,"Salaries & Benefits",34499.51,35000.0
+2025-07,Q3,North,IT,Opex,"Professional Fees",9171.21,0
+2025-07,Q3,North,IT,Opex,"Salaries & Benefits",67971.57,70000.0
+2025-07,Q3,North,IT,Opex,"Software & IT",66154.08,55000.0
+2025-07,Q3,North,Marketing,Opex,"Marketing & Advertising",86334.5,86700.0
+2025-07,Q3,North,Marketing,Opex,"Salaries & Benefits",62252.35,60000.0
+2025-07,Q3,North,Marketing,Opex,"Travel & Entertainment",5661.94,8000.0
+2025-07,Q3,North,Operations,Opex,"Facilities & Rent",45787.65,45000.0
+2025-07,Q3,North,Operations,Opex,"Salaries & Benefits",92535.6,90000.0
+2025-07,Q3,North,Operations,Opex,"Travel & Entertainment",7540.65,10000.0
+2025-07,Q3,North,Sales,Opex,"Salaries & Benefits",120795.11,120000.0
+2025-07,Q3,North,Sales,Opex,"Software & IT",12021.89,12000.0
+2025-07,Q3,North,Sales,Opex,"Travel & Entertainment",21594.19,30000.0
+2025-07,Q3,North,Sales,Revenue,"Product Revenue",1263455.77,1251600.0
+2025-07,Q3,North,Sales,Revenue,"Service Revenue",309387.64,300000.0
+2025-07,Q3,South,Operations,COGS,"Fulfilment & Logistics",92493.53,99300.0
+2025-07,Q3,South,Operations,COGS,Materials,407161.41,420500.0
+2025-07,Q3,South,Finance,Opex,"Facilities & Rent",12628.14,12800.0
+2025-07,Q3,South,Finance,Opex,"Professional Fees",21455.94,21200.0
+2025-07,Q3,South,Finance,Opex,"Salaries & Benefits",31755.38,34000.0
+2025-07,Q3,South,HR,Opex,"Professional Fees",6816.63,6800.0
+2025-07,Q3,South,HR,Opex,"Salaries & Benefits",30464.41,29800.0
+2025-07,Q3,South,IT,Opex,"Professional Fees",7237.83,0
+2025-07,Q3,South,IT,Opex,"Salaries & Benefits",59207.11,59500.0
+2025-07,Q3,South,IT,Opex,"Software & IT",55001.49,46800.0
+2025-07,Q3,South,Marketing,Opex,"Marketing & Advertising",71407.15,73700.0
+2025-07,Q3,South,Marketing,Opex,"Salaries & Benefits",50396.39,51000.0
+2025-07,Q3,South,Marketing,Opex,"Travel & Entertainment",5374.99,6800.0
+2025-07,Q3,South,Operations,Opex,"Facilities & Rent",39476.02,38200.0
+2025-07,Q3,South,Operations,Opex,"Salaries & Benefits",82577.82,76500.0
+2025-07,Q3,South,Operations,Opex,"Travel & Entertainment",6446.84,8500.0
+2025-07,Q3,South,Sales,Opex,"Salaries & Benefits",102032.63,102000.0
+2025-07,Q3,South,Sales,Opex,"Software & IT",10973.71,10200.0
+2025-07,Q3,South,Sales,Opex,"Travel & Entertainment",18486.28,25500.0
+2025-07,Q3,South,Sales,Revenue,"Product Revenue",934560.33,1001300.0
+2025-07,Q3,South,Sales,Revenue,"Service Revenue",238839.32,240000.0
+2025-07,Q3,West,Operations,COGS,"Fulfilment & Logistics",134513.35,136500.0
+2025-07,Q3,West,Operations,COGS,Materials,554309.88,578300.0
+2025-07,Q3,West,Finance,Opex,"Facilities & Rent",15428.64,15000.0
+2025-07,Q3,West,Finance,Opex,"Professional Fees",24109.29,25000.0
+2025-07,Q3,West,Finance,Opex,"Salaries & Benefits",40392.8,40000.0
+2025-07,Q3,West,HR,Opex,"Professional Fees",7947.32,8000.0
+2025-07,Q3,West,HR,Opex,"Salaries & Benefits",34429.94,35000.0
+2025-07,Q3,West,IT,Opex,"Professional Fees",8173.48,0
+2025-07,Q3,West,IT,Opex,"Salaries & Benefits",69038.27,70000.0
+2025-07,Q3,West,IT,Opex,"Software & IT",63913.04,55000.0
+2025-07,Q3,West,Marketing,Opex,"Marketing & Advertising",112570.13,86700.0
+2025-07,Q3,West,Marketing,Opex,"Salaries & Benefits",60555.43,60000.0
+2025-07,Q3,West,Marketing,Opex,"Travel & Entertainment",6094.3,8000.0
+2025-07,Q3,West,Operations,Opex,"Facilities & Rent",45765.96,45000.0
+2025-07,Q3,West,Operations,Opex,"Salaries & Benefits",99112.12,90000.0
+2025-07,Q3,West,Operations,Opex,"Travel & Entertainment",7359.2,10000.0
+2025-07,Q3,West,Sales,Opex,"Salaries & Benefits",126706.14,120000.0
+2025-07,Q3,West,Sales,Opex,"Software & IT",12136.78,12000.0
+2025-07,Q3,West,Sales,Opex,"Travel & Entertainment",22169.83,30000.0
+2025-07,Q3,West,Sales,Revenue,"Product Revenue",1333043.2,1376800.0
+2025-07,Q3,West,Sales,Revenue,"Service Revenue",374510.03,330000.0
+2025-08,Q3,East,Operations,COGS,"Fulfilment & Logistics",159143.16,150200.0
+2025-08,Q3,East,Operations,COGS,Materials,717210.78,637300.0
+2025-08,Q3,East,Finance,Opex,"Facilities & Rent",16239.3,16500.0
+2025-08,Q3,East,Finance,Opex,"Professional Fees",27034.7,27500.0
+2025-08,Q3,East,Finance,Opex,"Salaries & Benefits",43147.5,44000.0
+2025-08,Q3,East,HR,Opex,"Professional Fees",8522.23,8800.0
+2025-08,Q3,East,HR,Opex,"Salaries & Benefits",39538.91,38500.0
+2025-08,Q3,East,IT,Opex,"Professional Fees",9540.02,0
+2025-08,Q3,East,IT,Opex,"Salaries & Benefits",74418.07,77000.0
+2025-08,Q3,East,IT,Opex,"Software & IT",70845.95,60500.0
+2025-08,Q3,East,Marketing,Opex,"Marketing & Advertising",94300.06,96300.0
+2025-08,Q3,East,Marketing,Opex,"Salaries & Benefits",64898.74,66000.0
+2025-08,Q3,East,Marketing,Opex,"Travel & Entertainment",6915.91,8800.0
+2025-08,Q3,East,Operations,Opex,"Facilities & Rent",50406.05,49500.0
+2025-08,Q3,East,Operations,Opex,"Salaries & Benefits",105474.04,99000.0
+2025-08,Q3,East,Operations,Opex,"Travel & Entertainment",8335.67,11000.0
+2025-08,Q3,East,Sales,Opex,"Salaries & Benefits",127340.01,132000.0
+2025-08,Q3,East,Sales,Opex,"Software & IT",12865.05,13200.0
+2025-08,Q3,East,Sales,Opex,"Travel & Entertainment",24204.62,33000.0
+2025-08,Q3,East,Sales,Revenue,"Product Revenue",1609080.15,1517400.0
+2025-08,Q3,East,Sales,Revenue,"Service Revenue",360919.58,360000.0
+2025-08,Q3,North,Operations,COGS,"Fulfilment & Logistics",118154.47,125200.0
+2025-08,Q3,North,Operations,COGS,Materials,555049.6,531100.0
+2025-08,Q3,North,Finance,Opex,"Facilities & Rent",15121.36,15000.0
+2025-08,Q3,North,Finance,Opex,"Professional Fees",24354.88,25000.0
+2025-08,Q3,North,Finance,Opex,"Salaries & Benefits",39454.19,40000.0
+2025-08,Q3,North,HR,Opex,"Professional Fees",8119.01,8000.0
+2025-08,Q3,North,HR,Opex,"Salaries & Benefits",35584.9,35000.0
+2025-08,Q3,North,IT,Opex,"Professional Fees",8055.6,0
+2025-08,Q3,North,IT,Opex,"Salaries & Benefits",71105.62,70000.0
+2025-08,Q3,North,IT,Opex,"Software & IT",62026.15,55000.0
+2025-08,Q3,North,Marketing,Opex,"Marketing & Advertising",89078.73,87500.0
+2025-08,Q3,North,Marketing,Opex,"Salaries & Benefits",58355.73,60000.0
+2025-08,Q3,North,Marketing,Opex,"Travel & Entertainment",6086.89,8000.0
+2025-08,Q3,North,Operations,Opex,"Facilities & Rent",45290.68,45000.0
+2025-08,Q3,North,Operations,Opex,"Salaries & Benefits",96295.95,90000.0
+2025-08,Q3,North,Operations,Opex,"Travel & Entertainment",7568.91,10000.0
+2025-08,Q3,North,Sales,Opex,"Salaries & Benefits",122708.27,120000.0
+2025-08,Q3,North,Sales,Opex,"Software & IT",11368.93,12000.0
+2025-08,Q3,North,Sales,Opex,"Travel & Entertainment",21915.81,30000.0
+2025-08,Q3,North,Sales,Revenue,"Product Revenue",1241805.98,1264500.0
+2025-08,Q3,North,Sales,Revenue,"Service Revenue",289456.73,300000.0
+2025-08,Q3,South,Operations,COGS,"Fulfilment & Logistics",93855.11,100100.0
+2025-08,Q3,South,Operations,COGS,Materials,407279.43,424900.0
+2025-08,Q3,South,Finance,Opex,"Facilities & Rent",12578.73,12800.0
+2025-08,Q3,South,Finance,Opex,"Professional Fees",21746.45,21200.0
+2025-08,Q3,South,Finance,Opex,"Salaries & Benefits",34318.41,34000.0
+2025-08,Q3,South,HR,Opex,"Professional Fees",6541.28,6800.0
+2025-08,Q3,South,HR,Opex,"Salaries & Benefits",30880.09,29800.0
+2025-08,Q3,South,IT,Opex,"Professional Fees",8081.65,0
+2025-08,Q3,South,IT,Opex,"Salaries & Benefits",56891.85,59500.0
+2025-08,Q3,South,IT,Opex,"Software & IT",56228.7,46800.0
+2025-08,Q3,South,Marketing,Opex,"Marketing & Advertising",75226.34,74400.0
+2025-08,Q3,South,Marketing,Opex,"Salaries & Benefits",51478.43,51000.0
+2025-08,Q3,South,Marketing,Opex,"Travel & Entertainment",5113.03,6800.0
+2025-08,Q3,South,Operations,Opex,"Facilities & Rent",38951.78,38200.0
+2025-08,Q3,South,Operations,Opex,"Salaries & Benefits",80848.54,76500.0
+2025-08,Q3,South,Operations,Opex,"Travel & Entertainment",6303.09,8500.0
+2025-08,Q3,South,Sales,Opex,"Salaries & Benefits",99716.94,102000.0
+2025-08,Q3,South,Sales,Opex,"Software & IT",10153.69,10200.0
+2025-08,Q3,South,Sales,Opex,"Travel & Entertainment",18734.74,25500.0
+2025-08,Q3,South,Sales,Revenue,"Product Revenue",922813.7,1011600.0
+2025-08,Q3,South,Sales,Revenue,"Service Revenue",240059.52,240000.0
+2025-08,Q3,West,Operations,COGS,"Fulfilment & Logistics",139222.08,137700.0
+2025-08,Q3,West,Operations,COGS,Materials,615723.82,584200.0
+2025-08,Q3,West,Finance,Opex,"Facilities & Rent",15036.48,15000.0
+2025-08,Q3,West,Finance,Opex,"Professional Fees",25847.54,25000.0
+2025-08,Q3,West,Finance,Opex,"Salaries & Benefits",38531.19,40000.0
+2025-08,Q3,West,HR,Opex,"Professional Fees",7804.25,8000.0
+2025-08,Q3,West,HR,Opex,"Salaries & Benefits",34313.06,35000.0
+2025-08,Q3,West,IT,Opex,"Professional Fees",7872.18,0
+2025-08,Q3,West,IT,Opex,"Salaries & Benefits",65819.2,70000.0
+2025-08,Q3,West,IT,Opex,"Software & IT",64981.54,55000.0
+2025-08,Q3,West,Marketing,Opex,"Marketing & Advertising",117385.9,87500.0
+2025-08,Q3,West,Marketing,Opex,"Salaries & Benefits",59625.72,60000.0
+2025-08,Q3,West,Marketing,Opex,"Travel & Entertainment",5765.94,8000.0
+2025-08,Q3,West,Operations,Opex,"Facilities & Rent",44386.61,45000.0
+2025-08,Q3,West,Operations,Opex,"Salaries & Benefits",95790.46,90000.0
+2025-08,Q3,West,Operations,Opex,"Travel & Entertainment",7682.48,10000.0
+2025-08,Q3,West,Sales,Opex,"Salaries & Benefits",118409.61,120000.0
+2025-08,Q3,West,Sales,Opex,"Software & IT",12459.53,12000.0
+2025-08,Q3,West,Sales,Opex,"Travel & Entertainment",22355.25,30000.0
+2025-08,Q3,West,Sales,Revenue,"Product Revenue",1390720.21,1391000.0
+2025-08,Q3,West,Sales,Revenue,"Service Revenue",350494.36,330000.0
+2025-09,Q3,East,Operations,COGS,"Fulfilment & Logistics",158090.51,155200.0
+2025-09,Q3,East,Operations,COGS,Materials,719377.42,663300.0
+2025-09,Q3,East,Finance,Opex,"Facilities & Rent",16895.07,16500.0
+2025-09,Q3,East,Finance,Opex,"Professional Fees",27836.22,27500.0
+2025-09,Q3,East,Finance,Opex,"Salaries & Benefits",43755.37,44000.0
+2025-09,Q3,East,HR,Opex,"Professional Fees",9156.62,8800.0
+2025-09,Q3,East,HR,Opex,"Salaries & Benefits",39612.18,38500.0
+2025-09,Q3,East,IT,Opex,"Professional Fees",9450.56,0
+2025-09,Q3,East,IT,Opex,"Salaries & Benefits",78298.64,77000.0
+2025-09,Q3,East,IT,Opex,"Software & IT",69697.26,60500.0
+2025-09,Q3,East,Marketing,Opex,"Marketing & Advertising",100580.26,100200.0
+2025-09,Q3,East,Marketing,Opex,"Salaries & Benefits",64893.4,66000.0
+2025-09,Q3,East,Marketing,Opex,"Travel & Entertainment",6342.06,8800.0
+2025-09,Q3,East,Operations,Opex,"Facilities & Rent",49025.15,49500.0
+2025-09,Q3,East,Operations,Opex,"Salaries & Benefits",106004.75,99000.0
+2025-09,Q3,East,Operations,Opex,"Travel & Entertainment",7864.73,11000.0
+2025-09,Q3,East,Sales,Opex,"Salaries & Benefits",134924.38,132000.0
+2025-09,Q3,East,Sales,Opex,"Software & IT",12903.21,13200.0
+2025-09,Q3,East,Sales,Opex,"Travel & Entertainment",24597.04,33000.0
+2025-09,Q3,East,Sales,Revenue,"Product Revenue",1698709.6,1579400.0
+2025-09,Q3,East,Sales,Revenue,"Service Revenue",369711.78,360000.0
+2025-09,Q3,North,Operations,COGS,"Fulfilment & Logistics",122691.89,129300.0
+2025-09,Q3,North,Operations,COGS,Materials,549081.95,552800.0
+2025-09,Q3,North,Finance,Opex,"Facilities & Rent",14972.37,15000.0
+2025-09,Q3,North,Finance,Opex,"Professional Fees",25016.08,25000.0
+2025-09,Q3,North,Finance,Opex,"Salaries & Benefits",41260.67,40000.0
+2025-09,Q3,North,HR,Opex,"Professional Fees",8113.58,8000.0
+2025-09,Q3,North,HR,Opex,"Salaries & Benefits",34933.75,35000.0
+2025-09,Q3,North,IT,Opex,"Professional Fees",10374.7,0
+2025-09,Q3,North,IT,Opex,"Salaries & Benefits",68241.5,70000.0
+2025-09,Q3,North,IT,Opex,"Software & IT",65468.05,55000.0
+2025-09,Q3,North,Marketing,Opex,"Marketing & Advertising",89010.82,91100.0
+2025-09,Q3,North,Marketing,Opex,"Salaries & Benefits",60800.58,60000.0
+2025-09,Q3,North,Marketing,Opex,"Travel & Entertainment",6092.68,8000.0
+2025-09,Q3,North,Operations,Opex,"Facilities & Rent",45373.14,45000.0
+2025-09,Q3,North,Operations,Opex,"Salaries & Benefits",94606.7,90000.0
+2025-09,Q3,North,Operations,Opex,"Travel & Entertainment",7427.48,10000.0
+2025-09,Q3,North,Sales,Opex,"Salaries & Benefits",119297.11,120000.0
+2025-09,Q3,North,Sales,Opex,"Software & IT",11754.59,12000.0
+2025-09,Q3,North,Sales,Opex,"Travel & Entertainment",22295.1,30000.0
+2025-09,Q3,North,Sales,Revenue,"Product Revenue",1279538.63,1316100.0
+2025-09,Q3,North,Sales,Revenue,"Service Revenue",301331.35,300000.0
+2025-09,Q3,South,Operations,COGS,"Fulfilment & Logistics",96789.8,103400.0
+2025-09,Q3,South,Operations,COGS,Materials,429906.06,442200.0
+2025-09,Q3,South,Finance,Opex,"Facilities & Rent",12537.95,12800.0
+2025-09,Q3,South,Finance,Opex,"Professional Fees",20670.55,21200.0
+2025-09,Q3,South,Finance,Opex,"Salaries & Benefits",34548.68,34000.0
+2025-09,Q3,South,HR,Opex,"Professional Fees",6919.53,6800.0
+2025-09,Q3,South,HR,Opex,"Salaries & Benefits",29753.46,29800.0
+2025-09,Q3,South,IT,Opex,"Professional Fees",7263.73,0
+2025-09,Q3,South,IT,Opex,"Salaries & Benefits",58888.85,59500.0
+2025-09,Q3,South,IT,Opex,"Software & IT",53708.45,46800.0
+2025-09,Q3,South,Marketing,Opex,"Marketing & Advertising",79146.19,77400.0
+2025-09,Q3,South,Marketing,Opex,"Salaries & Benefits",51360.76,51000.0
+2025-09,Q3,South,Marketing,Opex,"Travel & Entertainment",5040.45,6800.0
+2025-09,Q3,South,Operations,Opex,"Facilities & Rent",38072.53,38200.0
+2025-09,Q3,South,Operations,Opex,"Salaries & Benefits",85264.22,76500.0
+2025-09,Q3,South,Operations,Opex,"Travel & Entertainment",6278.39,8500.0
+2025-09,Q3,South,Sales,Opex,"Salaries & Benefits",103761.87,102000.0
+2025-09,Q3,South,Sales,Opex,"Software & IT",9823.75,10200.0
+2025-09,Q3,South,Sales,Opex,"Travel & Entertainment",19719.41,25500.0
+2025-09,Q3,South,Sales,Revenue,"Product Revenue",967894.59,1052900.0
+2025-09,Q3,South,Sales,Revenue,"Service Revenue",243641.02,240000.0
+2025-09,Q3,West,Operations,COGS,"Fulfilment & Logistics",140506.73,142200.0
+2025-09,Q3,West,Operations,COGS,Materials,626448.56,608000.0
+2025-09,Q3,West,Finance,Opex,"Facilities & Rent",14734.33,15000.0
+2025-09,Q3,West,Finance,Opex,"Professional Fees",24463.53,25000.0
+2025-09,Q3,West,Finance,Opex,"Salaries & Benefits",40752.73,40000.0
+2025-09,Q3,West,Finance,Opex,Uncategorised,2845.84,0
+2025-09,Q3,West,HR,Opex,"Professional Fees",7942.74,8000.0
+2025-09,Q3,West,HR,Opex,"Salaries & Benefits",34031.51,35000.0
+2025-09,Q3,West,IT,Opex,"Professional Fees",10106.57,0
+2025-09,Q3,West,IT,Opex,"Salaries & Benefits",69252.05,70000.0
+2025-09,Q3,West,IT,Opex,"Software & IT",63371.16,55000.0
+2025-09,Q3,West,Marketing,Opex,"Marketing & Advertising",119355.1,91100.0
+2025-09,Q3,West,Marketing,Opex,"Salaries & Benefits",62168.76,60000.0
+2025-09,Q3,West,Marketing,Opex,"Travel & Entertainment",6017.97,8000.0
+2025-09,Q3,West,Operations,Opex,"Facilities & Rent",46465.1,45000.0
+2025-09,Q3,West,Operations,Opex,"Salaries & Benefits",93795.84,90000.0
+2025-09,Q3,West,Operations,Opex,"Travel & Entertainment",7572.6,10000.0
+2025-09,Q3,West,Sales,Opex,"Salaries & Benefits",117649.99,120000.0
+2025-09,Q3,West,Sales,Opex,"Software & IT",12300.83,12000.0
+2025-09,Q3,West,Sales,Opex,"Travel & Entertainment",21472.85,30000.0
+2025-09,Q3,West,Sales,Revenue,"Product Revenue",1454951.41,1447700.0
+2025-09,Q3,West,Sales,Revenue,"Service Revenue",362510.85,330000.0
+2025-10,Q4,East,Operations,COGS,"Fulfilment & Logistics",176731.36,158900.0
+2025-10,Q4,East,Operations,COGS,Materials,771111.08,682800.0
+2025-10,Q4,East,Finance,Opex,"Facilities & Rent",16717.26,16500.0
+2025-10,Q4,East,Finance,Opex,"Professional Fees",34735.92,27500.0
+2025-10,Q4,East,Finance,Opex,"Salaries & Benefits",43000.86,44000.0
+2025-10,Q4,East,HR,Opex,"Professional Fees",8585.38,8800.0
+2025-10,Q4,East,HR,Opex,"Salaries & Benefits",37985.15,38500.0
+2025-10,Q4,East,IT,Opex,"Salaries & Benefits",76597.26,77000.0
+2025-10,Q4,East,IT,Opex,"Software & IT",70699.18,60500.0
+2025-10,Q4,East,Marketing,Opex,"Marketing & Advertising",111640.19,103200.0
+2025-10,Q4,East,Marketing,Opex,"Salaries & Benefits",66133.31,66000.0
+2025-10,Q4,East,Marketing,Opex,"Travel & Entertainment",6641.87,8800.0
+2025-10,Q4,East,Operations,Opex,"Facilities & Rent",48642.07,49500.0
+2025-10,Q4,East,Operations,Opex,"Salaries & Benefits",103087.97,99000.0
+2025-10,Q4,East,Operations,Opex,"Travel & Entertainment",8293.65,11000.0
+2025-10,Q4,East,Sales,Opex,"Salaries & Benefits",132159.95,132000.0
+2025-10,Q4,East,Sales,Opex,"Software & IT",13475.75,13200.0
+2025-10,Q4,East,Sales,Opex,"Travel & Entertainment",24975.83,33000.0
+2025-10,Q4,East,Sales,Revenue,"Product Revenue",1729695.1,1625800.0
+2025-10,Q4,East,Sales,Revenue,"Service Revenue",366918.82,360000.0
+2025-10,Q4,North,Operations,COGS,"Fulfilment & Logistics",146380.89,132400.0
+2025-10,Q4,North,Operations,COGS,Materials,578902.53,569000.0
+2025-10,Q4,North,Finance,Opex,"Facilities & Rent",16212.18,15000.0
+2025-10,Q4,North,Finance,Opex,"Professional Fees",29298.54,25000.0
+2025-10,Q4,North,Finance,Opex,"Salaries & Benefits",41631.04,40000.0
+2025-10,Q4,North,HR,Opex,"Professional Fees",7898.57,8000.0
+2025-10,Q4,North,HR,Opex,"Salaries & Benefits",36606.45,35000.0
+2025-10,Q4,North,IT,Opex,"Salaries & Benefits",69608.31,70000.0
+2025-10,Q4,North,IT,Opex,"Software & IT",65296.77,55000.0
+2025-10,Q4,North,Marketing,Opex,"Marketing & Advertising",101505.69,93800.0
+2025-10,Q4,North,Marketing,Opex,"Salaries & Benefits",62693.57,60000.0
+2025-10,Q4,North,Marketing,Opex,"Travel & Entertainment",6108.08,8000.0
+2025-10,Q4,North,Operations,Opex,"Facilities & Rent",46169.4,45000.0
+2025-10,Q4,North,Operations,Opex,"Salaries & Benefits",92016.04,90000.0
+2025-10,Q4,North,Operations,Opex,"Travel & Entertainment",7556.76,10000.0
+2025-10,Q4,North,Sales,Opex,"Salaries & Benefits",121892.88,120000.0
+2025-10,Q4,North,Sales,Opex,"Software & IT",12090.8,12000.0
+2025-10,Q4,North,Sales,Opex,"Travel & Entertainment",23087.53,30000.0
+2025-10,Q4,North,Sales,Revenue,"Product Revenue",1316908.65,1354800.0
+2025-10,Q4,North,Sales,Revenue,"Service Revenue",294545.51,300000.0
+2025-10,Q4,South,Operations,COGS,"Fulfilment & Logistics",113884.08,105900.0
+2025-10,Q4,South,Operations,COGS,Materials,469900.9,455200.0
+2025-10,Q4,South,Finance,Opex,"Facilities & Rent",12919.49,12800.0
+2025-10,Q4,South,Finance,Opex,"Professional Fees",24453.19,21200.0
+2025-10,Q4,South,Finance,Opex,"Salaries & Benefits",33390.37,34000.0
+2025-10,Q4,South,HR,Opex,"Professional Fees",6732.03,6800.0
+2025-10,Q4,South,HR,Opex,"Salaries & Benefits",29843.51,29800.0
+2025-10,Q4,South,IT,Opex,"Salaries & Benefits",60437.74,59500.0
+2025-10,Q4,South,IT,Opex,"Software & IT",54511.44,46800.0
+2025-10,Q4,South,Marketing,Opex,"Marketing & Advertising",88356.34,79700.0
+2025-10,Q4,South,Marketing,Opex,"Salaries & Benefits",50636.0,51000.0
+2025-10,Q4,South,Marketing,Opex,"Travel & Entertainment",5058.73,6800.0
+2025-10,Q4,South,Operations,Opex,"Facilities & Rent",38014.74,38200.0
+2025-10,Q4,South,Operations,Opex,"Salaries & Benefits",80696.44,76500.0
+2025-10,Q4,South,Operations,Opex,"Travel & Entertainment",6447.29,8500.0
+2025-10,Q4,South,Sales,Opex,"Salaries & Benefits",98630.51,102000.0
+2025-10,Q4,South,Sales,Opex,"Software & IT",9786.21,10200.0
+2025-10,Q4,South,Sales,Opex,"Travel & Entertainment",19127.18,25500.0
+2025-10,Q4,South,Sales,Revenue,"Product Revenue",1084770.59,1083900.0
+2025-10,Q4,South,Sales,Revenue,"Service Revenue",233552.23,240000.0
+2025-10,Q4,West,Operations,COGS,"Fulfilment & Logistics",156428.29,145600.0
+2025-10,Q4,West,Operations,COGS,Materials,659678.17,625900.0
+2025-10,Q4,West,Finance,Opex,"Facilities & Rent",14200.54,15000.0
+2025-10,Q4,West,Finance,Opex,"Professional Fees",28573.66,25000.0
+2025-10,Q4,West,Finance,Opex,"Salaries & Benefits",41147.2,40000.0
+2025-10,Q4,West,HR,Opex,"Professional Fees",8020.51,8000.0
+2025-10,Q4,West,HR,Opex,"Salaries & Benefits",35179.36,35000.0
+2025-10,Q4,West,IT,Opex,"Salaries & Benefits",70562.52,70000.0
+2025-10,Q4,West,IT,Opex,"Software & IT",67665.88,55000.0
+2025-10,Q4,West,Marketing,Opex,"Marketing & Advertising",102761.7,93800.0
+2025-10,Q4,West,Marketing,Opex,"Salaries & Benefits",63179.31,60000.0
+2025-10,Q4,West,Marketing,Opex,"Travel & Entertainment",5753.22,8000.0
+2025-10,Q4,West,Operations,Opex,"Facilities & Rent",44039.83,45000.0
+2025-10,Q4,West,Operations,Opex,"Salaries & Benefits",93657.67,90000.0
+2025-10,Q4,West,Operations,Opex,"Travel & Entertainment",7292.54,10000.0
+2025-10,Q4,West,Sales,Opex,"Salaries & Benefits",115057.03,120000.0
+2025-10,Q4,West,Sales,Opex,"Software & IT",11630.09,12000.0
+2025-10,Q4,West,Sales,Opex,"Travel & Entertainment",21889.93,30000.0
+2025-10,Q4,West,Sales,Revenue,"Product Revenue",1517079.41,1490300.0
+2025-10,Q4,West,Sales,Revenue,"Service Revenue",353992.54,330000.0
+2025-11,Q4,East,Operations,COGS,"Fulfilment & Logistics",191997.02,167500.0
+2025-11,Q4,East,Operations,COGS,Materials,829500.25,728400.0
+2025-11,Q4,East,Finance,Opex,"Facilities & Rent",16831.34,16500.0
+2025-11,Q4,East,Finance,Opex,"Professional Fees",32191.97,27500.0
+2025-11,Q4,East,Finance,Opex,"Salaries & Benefits",44123.83,44000.0
+2025-11,Q4,East,Finance,Opex,Uncategorised,627.24,0
+2025-11,Q4,East,HR,Opex,"Professional Fees",9056.54,8800.0
+2025-11,Q4,East,HR,Opex,"Salaries & Benefits",39013.71,38500.0
+2025-11,Q4,East,IT,Opex,"Salaries & Benefits",79111.06,77000.0
+2025-11,Q4,East,IT,Opex,"Software & IT",72398.25,60500.0
+2025-11,Q4,East,Marketing,Opex,"Marketing & Advertising",115132.8,110100.0
+2025-11,Q4,East,Marketing,Opex,"Salaries & Benefits",65652.69,66000.0
+2025-11,Q4,East,Marketing,Opex,"Travel & Entertainment",6719.85,8800.0
+2025-11,Q4,East,Operations,Opex,"Facilities & Rent",50563.27,49500.0
+2025-11,Q4,East,Operations,Opex,"Salaries & Benefits",103071.17,99000.0
+2025-11,Q4,East,Operations,Opex,"Travel & Entertainment",8224.77,11000.0
+2025-11,Q4,East,Sales,Opex,"Salaries & Benefits",138804.57,132000.0
+2025-11,Q4,East,Sales,Opex,"Software & IT",13561.05,13200.0
+2025-11,Q4,East,Sales,Opex,"Travel & Entertainment",23751.64,33000.0
+2025-11,Q4,East,Sales,Revenue,"Product Revenue",1841826.66,1734200.0
+2025-11,Q4,East,Sales,Revenue,"Service Revenue",370449.23,360000.0
+2025-11,Q4,North,Operations,COGS,"Fulfilment & Logistics",141550.54,139600.0
+2025-11,Q4,North,Operations,COGS,Materials,619038.58,607000.0
+2025-11,Q4,North,Finance,Opex,"Facilities & Rent",14682.71,15000.0
+2025-11,Q4,North,Finance,Opex,"Professional Fees",29831.42,25000.0
+2025-11,Q4,North,Finance,Opex,"Salaries & Benefits",38635.04,40000.0
+2025-11,Q4,North,HR,Opex,"Professional Fees",8112.89,8000.0
+2025-11,Q4,North,HR,Opex,"Salaries & Benefits",33960.98,35000.0
+2025-11,Q4,North,IT,Opex,"Salaries & Benefits",67762.79,70000.0
+2025-11,Q4,North,IT,Opex,"Software & IT",66809.65,55000.0
+2025-11,Q4,North,Marketing,Opex,"Marketing & Advertising",106766.86,100000.0
+2025-11,Q4,North,Marketing,Opex,"Salaries & Benefits",59043.34,60000.0
+2025-11,Q4,North,Marketing,Opex,"Travel & Entertainment",6227.16,8000.0
+2025-11,Q4,North,Operations,Opex,"Facilities & Rent",44464.45,45000.0
+2025-11,Q4,North,Operations,Opex,"Salaries & Benefits",91140.57,90000.0
+2025-11,Q4,North,Operations,Opex,"Travel & Entertainment",7388.86,10000.0
+2025-11,Q4,North,Sales,Opex,"Salaries & Benefits",121565.3,120000.0
+2025-11,Q4,North,Sales,Opex,"Software & IT",12109.9,12000.0
+2025-11,Q4,North,Sales,Opex,"Travel & Entertainment",22277.53,30000.0
+2025-11,Q4,North,Sales,Revenue,"Product Revenue",1430672.87,1445200.0
+2025-11,Q4,North,Sales,Revenue,"Service Revenue",299939.4,300000.0
+2025-11,Q4,South,Operations,COGS,"Fulfilment & Logistics",116149.32,111700.0
+2025-11,Q4,South,Operations,COGS,Materials,517108.81,485600.0
+2025-11,Q4,South,Finance,Opex,"Facilities & Rent",12807.44,12800.0
+2025-11,Q4,South,Finance,Opex,"Professional Fees",25844.82,21200.0
+2025-11,Q4,South,Finance,Opex,"Salaries & Benefits",33738.5,34000.0
+2025-11,Q4,South,HR,Opex,"Professional Fees",6653.9,6800.0
+2025-11,Q4,South,HR,Opex,"Salaries & Benefits",29627.84,29800.0
+2025-11,Q4,South,IT,Opex,"Salaries & Benefits",60003.79,59500.0
+2025-11,Q4,South,IT,Opex,"Software & IT",57339.94,46800.0
+2025-11,Q4,South,Marketing,Opex,"Marketing & Advertising",94825.14,85000.0
+2025-11,Q4,South,Marketing,Opex,"Salaries & Benefits",50538.69,51000.0
+2025-11,Q4,South,Marketing,Opex,"Travel & Entertainment",4971.1,6800.0
+2025-11,Q4,South,Operations,Opex,"Facilities & Rent",38741.43,38200.0
+2025-11,Q4,South,Operations,Opex,"Salaries & Benefits",79995.07,76500.0
+2025-11,Q4,South,Operations,Opex,"Travel & Entertainment",6193.74,8500.0
+2025-11,Q4,South,Sales,Opex,"Salaries & Benefits",102649.24,102000.0
+2025-11,Q4,South,Sales,Opex,"Software & IT",9982.3,10200.0
+2025-11,Q4,South,Sales,Opex,"Travel & Entertainment",19031.3,25500.0
+2025-11,Q4,South,Sales,Revenue,"Product Revenue",1162864.27,1156100.0
+2025-11,Q4,South,Sales,Revenue,"Service Revenue",236694.12,240000.0
+2025-11,Q4,West,Operations,COGS,"Fulfilment & Logistics",166124.12,153600.0
+2025-11,Q4,West,Operations,COGS,Materials,663697.69,667700.0
+2025-11,Q4,West,Finance,Opex,"Facilities & Rent",14464.82,15000.0
+2025-11,Q4,West,Finance,Opex,"Professional Fees",29104.19,25000.0
+2025-11,Q4,West,Finance,Opex,"Salaries & Benefits",41918.37,40000.0
+2025-11,Q4,West,HR,Opex,"Professional Fees",8032.24,8000.0
+2025-11,Q4,West,HR,Opex,"Salaries & Benefits",34641.44,35000.0
+2025-11,Q4,West,IT,Opex,"Salaries & Benefits",72646.53,70000.0
+2025-11,Q4,West,IT,Opex,"Software & IT",66661.99,55000.0
+2025-11,Q4,West,Marketing,Opex,"Marketing & Advertising",109255.0,100000.0
+2025-11,Q4,West,Marketing,Opex,"Salaries & Benefits",60276.28,60000.0
+2025-11,Q4,West,Marketing,Opex,"Travel & Entertainment",6002.35,8000.0
+2025-11,Q4,West,Operations,Opex,"Facilities & Rent",45843.04,45000.0
+2025-11,Q4,West,Operations,Opex,"Salaries & Benefits",89687.28,90000.0
+2025-11,Q4,West,Operations,Opex,"Travel & Entertainment",7374.01,10000.0
+2025-11,Q4,West,Sales,Opex,"Salaries & Benefits",116262.3,120000.0
+2025-11,Q4,West,Sales,Opex,"Software & IT",12303.16,12000.0
+2025-11,Q4,West,Sales,Opex,"Travel & Entertainment",22676.78,30000.0
+2025-11,Q4,West,Sales,Revenue,"Product Revenue",1576408.35,1589700.0
+2025-11,Q4,West,Sales,Revenue,"Service Revenue",365588.98,330000.0
+2025-12,Q4,East,Operations,COGS,"Fulfilment & Logistics",199958.22,177400.0
+2025-12,Q4,East,Operations,COGS,Materials,848234.94,780400.0
+2025-12,Q4,East,Finance,Opex,"Facilities & Rent",16166.82,16500.0
+2025-12,Q4,East,Finance,Opex,"Professional Fees",33253.66,27500.0
+2025-12,Q4,East,Finance,Opex,"Salaries & Benefits",42258.95,44000.0
+2025-12,Q4,East,Finance,Opex,Uncategorised,588.98,0
+2025-12,Q4,East,HR,Opex,"Professional Fees",8920.06,8800.0
+2025-12,Q4,East,HR,Opex,"Salaries & Benefits",37390.0,38500.0
+2025-12,Q4,East,IT,Opex,"Salaries & Benefits",78931.02,77000.0
+2025-12,Q4,East,IT,Opex,"Software & IT",71036.14,60500.0
+2025-12,Q4,East,Marketing,Opex,"Marketing & Advertising",125291.71,117900.0
+2025-12,Q4,East,Marketing,Opex,"Salaries & Benefits",63991.95,66000.0
+2025-12,Q4,East,Marketing,Opex,"Travel & Entertainment",6464.9,8800.0
+2025-12,Q4,East,Operations,Opex,"Facilities & Rent",50367.4,49500.0
+2025-12,Q4,East,Operations,Opex,"Salaries & Benefits",102991.92,99000.0
+2025-12,Q4,East,Operations,Opex,"Travel & Entertainment",8351.17,11000.0
+2025-12,Q4,East,Sales,Opex,"Salaries & Benefits",131456.84,132000.0
+2025-12,Q4,East,Sales,Opex,"Software & IT",13886.56,13200.0
+2025-12,Q4,East,Sales,Opex,"Travel & Entertainment",23959.08,33000.0
+2025-12,Q4,East,Sales,Revenue,"Product Revenue",1945292.71,1858100.0
+2025-12,Q4,East,Sales,Revenue,"Service Revenue",363835.73,360000.0
+2025-12,Q4,North,Operations,COGS,"Fulfilment & Logistics",150563.12,147900.0
+2025-12,Q4,North,Operations,COGS,Materials,684416.31,650300.0
+2025-12,Q4,North,Finance,Opex,"Facilities & Rent",14572.22,15000.0
+2025-12,Q4,North,Finance,Opex,"Professional Fees",30130.47,25000.0
+2025-12,Q4,North,Finance,Opex,"Salaries & Benefits",40183.88,40000.0
+2025-12,Q4,North,HR,Opex,"Professional Fees",7700.64,8000.0
+2025-12,Q4,North,HR,Opex,"Salaries & Benefits",34400.38,35000.0
+2025-12,Q4,North,IT,Opex,"Salaries & Benefits",69609.8,70000.0
+2025-12,Q4,North,IT,Opex,"Software & IT",66395.79,55000.0
+2025-12,Q4,North,Marketing,Opex,"Marketing & Advertising",116232.44,107200.0
+2025-12,Q4,North,Marketing,Opex,"Salaries & Benefits",59722.66,60000.0
+2025-12,Q4,North,Marketing,Opex,"Travel & Entertainment",6239.84,8000.0
+2025-12,Q4,North,Operations,Opex,"Facilities & Rent",45277.68,45000.0
+2025-12,Q4,North,Operations,Opex,"Salaries & Benefits",95383.09,90000.0
+2025-12,Q4,North,Operations,Opex,"Travel & Entertainment",7810.01,10000.0
+2025-12,Q4,North,Sales,Opex,"Salaries & Benefits",120933.61,120000.0
+2025-12,Q4,North,Sales,Opex,"Software & IT",12729.49,12000.0
+2025-12,Q4,North,Sales,Opex,"Travel & Entertainment",22322.81,30000.0
+2025-12,Q4,North,Sales,Revenue,"Product Revenue",1501003.13,1548400.0
+2025-12,Q4,North,Sales,Revenue,"Service Revenue",295482.76,300000.0
+2025-12,Q4,South,Operations,COGS,"Fulfilment & Logistics",126887.91,118300.0
+2025-12,Q4,South,Operations,COGS,Materials,538769.58,520300.0
+2025-12,Q4,South,Finance,Opex,"Facilities & Rent",13100.38,12800.0
+2025-12,Q4,South,Finance,Opex,"Professional Fees",25024.82,21200.0
+2025-12,Q4,South,Finance,Opex,"Salaries & Benefits",35020.99,34000.0
+2025-12,Q4,South,HR,Opex,"Professional Fees",6812.34,6800.0
+2025-12,Q4,South,HR,Opex,"Salaries & Benefits",28859.62,29800.0
+2025-12,Q4,South,IT,Opex,"Salaries & Benefits",59379.04,59500.0
+2025-12,Q4,South,IT,Opex,"Software & IT",55959.28,46800.0
+2025-12,Q4,South,Marketing,Opex,"Marketing & Advertising",99774.22,91100.0
+2025-12,Q4,South,Marketing,Opex,"Salaries & Benefits",51552.7,51000.0
+2025-12,Q4,South,Marketing,Opex,"Travel & Entertainment",5165.16,6800.0
+2025-12,Q4,South,Operations,Opex,"Facilities & Rent",39837.66,38200.0
+2025-12,Q4,South,Operations,Opex,"Salaries & Benefits",83197.13,76500.0
+2025-12,Q4,South,Operations,Opex,"Travel & Entertainment",6099.63,8500.0
+2025-12,Q4,South,Sales,Opex,"Salaries & Benefits",106625.77,102000.0
+2025-12,Q4,South,Sales,Opex,"Software & IT",10254.22,10200.0
+2025-12,Q4,South,Sales,Opex,"Travel & Entertainment",19310.06,25500.0
+2025-12,Q4,South,Sales,Revenue,"Product Revenue",1258727.86,1238700.0
+2025-12,Q4,South,Sales,Revenue,"Service Revenue",240199.47,240000.0
+2025-12,Q4,West,Operations,COGS,"Fulfilment & Logistics",176704.87,162700.0
+2025-12,Q4,West,Operations,COGS,Materials,732131.57,715300.0
+2025-12,Q4,West,Finance,Opex,"Facilities & Rent",15523.01,15000.0
+2025-12,Q4,West,Finance,Opex,"Professional Fees",30201.58,25000.0
+2025-12,Q4,West,Finance,Opex,"Salaries & Benefits",39529.28,40000.0
+2025-12,Q4,West,Finance,Opex,Uncategorised,4472.7,0
+2025-12,Q4,West,HR,Opex,"Professional Fees",7829.68,8000.0
+2025-12,Q4,West,HR,Opex,"Salaries & Benefits",35855.9,35000.0
+2025-12,Q4,West,IT,Opex,"Salaries & Benefits",70247.91,70000.0
+2025-12,Q4,West,IT,Opex,"Software & IT",65295.73,55000.0
+2025-12,Q4,West,Marketing,Opex,"Marketing & Advertising",117943.73,107200.0
+2025-12,Q4,West,Marketing,Opex,"Salaries & Benefits",61474.59,60000.0
+2025-12,Q4,West,Marketing,Opex,"Travel & Entertainment",6105.52,8000.0
+2025-12,Q4,West,Operations,Opex,"Facilities & Rent",47466.62,45000.0
+2025-12,Q4,West,Operations,Opex,"Salaries & Benefits",94115.64,90000.0
+2025-12,Q4,West,Operations,Opex,"Travel & Entertainment",7599.91,10000.0
+2025-12,Q4,West,Sales,Opex,"Salaries & Benefits",116829.41,120000.0
+2025-12,Q4,West,Sales,Opex,"Software & IT",11792.9,12000.0
+2025-12,Q4,West,Sales,Opex,"Travel & Entertainment",22771.31,30000.0
+2025-12,Q4,West,Sales,Revenue,"Product Revenue",1689167.91,1703200.0
+2025-12,Q4,West,Sales,Revenue,"Service Revenue",355176.96,330000.0

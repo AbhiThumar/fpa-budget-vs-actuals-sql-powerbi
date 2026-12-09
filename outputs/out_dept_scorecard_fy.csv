@@ -1,0 +1,7 @@
+cost_center,spend_actual,spend_budget,variance_fav,variance_pct,flag
+Operations,40792174.48,40033400.0,-758774.48,-1.9,Unfav
+IT,6497379.39,5925600.0,-571779.39,-9.6,Unfav
+Marketing,7588639.84,7488800.0,-99839.84,-1.3,Unfav
+Finance,3847951.95,3792000.0,-55951.95,-1.5,Unfav
+HR,2037852.41,2038800.0,947.59,0.0,Fav
+Sales,7328682.23,7678800.0,350117.77,4.6,Fav

@@ -1,0 +1,19 @@
+section,line_item,actual,budget,variance_fav,variance_pct,flag
+Revenue,"Product Revenue",63948582.6,63960000.0,-11417.4,0.0,Unfav
+Revenue,"Service Revenue",15139975.82,14760000.0,379975.82,2.6,Fav
+Subtotal,"Total Revenue",79088558.42,78720000.0,368558.42,0.5,Fav
+COGS,"Fulfilment & Logistics",6432786.05,6298000.0,-134786.05,-2.1,Unfav
+COGS,Materials,27413330.48,26863000.0,-550330.48,-2.0,Unfav
+Subtotal,"Total COGS",33846116.53,33161000.0,-685116.53,-2.1,Unfav
+Profit,"Gross Profit",45242441.89,45559000.0,-316558.11,-0.7,Unfav
+"Margin %","Gross Margin %",57.2,57.9,-0.7,,Unfav
+Opex,"Facilities & Rent",2863322.48,2844000.0,-19322.48,-0.7,Unfav
+Opex,"Marketing & Advertising",4456667.25,4265600.0,-191067.25,-4.5,Unfav
+Opex,"Professional Fees",1835587.85,1563600.0,-271987.85,-17.4,Unfav
+Opex,"Salaries & Benefits",19830953.89,19671600.0,-159353.89,-0.8,Unfav
+Opex,"Software & IT",3545259.81,3176400.0,-368859.81,-11.6,Unfav
+Opex,"Travel & Entertainment",1704658.97,2275200.0,570541.03,25.1,Fav
+Opex,Uncategorised,10113.52,0.0,-10113.52,,Unfav
+Subtotal,"Total Opex",34246563.77,33796400.0,-450163.77,-1.3,Unfav
+Profit,"Operating Profit",10995878.12,11762600.0,-766721.88,-6.5,Unfav
+"Margin %","Operating Margin %",13.9,14.9,-1.0,,Unfav
