@@ -3,6 +3,7 @@
 End-to-end Financial Planning & Analysis (FP&A) data pipeline and executive variance dashboard built in **100% self-contained SQLite SQL** and **Power BI Desktop (DAX)**.
 
 > **Note:** All data is **synthetic** (fictional multi-region retailer, FY2025, seed `2025`), created for portfolio demonstration — not real company data.
+> **Non-technical reader?** Open the plain-English walkthrough with embedded screenshots: [docs/FPA_Executive_Project_Walkthrough.docx](docs/FPA_Executive_Project_Walkthrough.docx).
 
 ---
 
@@ -70,6 +71,8 @@ fpa-budget-vs-actuals-sql/
 ├── data/
 │   ├── gl_entries_raw.csv                      # Source CSV copy: 6,407 messy GL postings
 │   └── budget.csv                              # Source CSV copy: 960 monthly budget lines
+├── docs/
+│   └── FPA_Executive_Project_Walkthrough.docx  # Non-technical executive walkthrough with embedded screenshots
 ├── sql/
 │   ├── 01_create_and_seed_data.sql             # Self-contained DDL + INSERTs for all 7,367 rows
 │   ├── 02_clean_and_reconcile.sql              # Dedupe, CASE WHEN cleaning, UNION-of-keys -> fact_monthly
