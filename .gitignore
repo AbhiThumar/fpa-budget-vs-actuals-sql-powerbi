@@ -1,0 +1,18 @@
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# SQLite journal / temp files
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-journal
+
+# Power BI Desktop temp / lock / backup files (keep .pbix and screenshots tracked)
+~$*.pbix
+*.pbix.tmp
+*.pbit.tmp
+*.pbix.bak
