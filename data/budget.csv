@@ -1,0 +1,961 @@
+fiscal_month,region,cost_center,account_code,category,budget_amount
+2025-01,North,Sales,4000,Product Revenue,1161300.0
+2025-01,North,Sales,4100,Service Revenue,300000.0
+2025-01,North,Operations,5000,Materials,487700.0
+2025-01,North,Operations,5100,Fulfilment & Logistics,116900.0
+2025-01,North,Sales,6000,Salaries & Benefits,120000.0
+2025-01,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-01,North,Operations,6000,Salaries & Benefits,90000.0
+2025-01,North,IT,6000,Salaries & Benefits,70000.0
+2025-01,North,HR,6000,Salaries & Benefits,35000.0
+2025-01,North,Finance,6000,Salaries & Benefits,40000.0
+2025-01,North,Marketing,6100,Marketing & Advertising,80400.0
+2025-01,North,IT,6200,Software & IT,55000.0
+2025-01,North,Sales,6200,Software & IT,12000.0
+2025-01,North,Sales,6300,Travel & Entertainment,30000.0
+2025-01,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-01,North,Operations,6300,Travel & Entertainment,10000.0
+2025-01,North,Operations,6400,Facilities & Rent,45000.0
+2025-01,North,Finance,6400,Facilities & Rent,15000.0
+2025-01,North,Finance,6500,Professional Fees,25000.0
+2025-01,North,HR,6500,Professional Fees,8000.0
+2025-02,North,Sales,4000,Product Revenue,1187100.0
+2025-02,North,Sales,4100,Service Revenue,300000.0
+2025-02,North,Operations,5000,Materials,498600.0
+2025-02,North,Operations,5100,Fulfilment & Logistics,119000.0
+2025-02,North,Sales,6000,Salaries & Benefits,120000.0
+2025-02,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-02,North,Operations,6000,Salaries & Benefits,90000.0
+2025-02,North,IT,6000,Salaries & Benefits,70000.0
+2025-02,North,HR,6000,Salaries & Benefits,35000.0
+2025-02,North,Finance,6000,Salaries & Benefits,40000.0
+2025-02,North,Marketing,6100,Marketing & Advertising,82200.0
+2025-02,North,IT,6200,Software & IT,55000.0
+2025-02,North,Sales,6200,Software & IT,12000.0
+2025-02,North,Sales,6300,Travel & Entertainment,30000.0
+2025-02,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-02,North,Operations,6300,Travel & Entertainment,10000.0
+2025-02,North,Operations,6400,Facilities & Rent,45000.0
+2025-02,North,Finance,6400,Facilities & Rent,15000.0
+2025-02,North,Finance,6500,Professional Fees,25000.0
+2025-02,North,HR,6500,Professional Fees,8000.0
+2025-03,North,Sales,4000,Product Revenue,1225800.0
+2025-03,North,Sales,4100,Service Revenue,300000.0
+2025-03,North,Operations,5000,Materials,514800.0
+2025-03,North,Operations,5100,Fulfilment & Logistics,122100.0
+2025-03,North,Sales,6000,Salaries & Benefits,120000.0
+2025-03,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-03,North,Operations,6000,Salaries & Benefits,90000.0
+2025-03,North,IT,6000,Salaries & Benefits,70000.0
+2025-03,North,HR,6000,Salaries & Benefits,35000.0
+2025-03,North,Finance,6000,Salaries & Benefits,40000.0
+2025-03,North,Marketing,6100,Marketing & Advertising,84900.0
+2025-03,North,IT,6200,Software & IT,55000.0
+2025-03,North,Sales,6200,Software & IT,12000.0
+2025-03,North,Sales,6300,Travel & Entertainment,30000.0
+2025-03,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-03,North,Operations,6300,Travel & Entertainment,10000.0
+2025-03,North,Operations,6400,Facilities & Rent,45000.0
+2025-03,North,Finance,6400,Facilities & Rent,15000.0
+2025-03,North,Finance,6500,Professional Fees,25000.0
+2025-03,North,HR,6500,Professional Fees,8000.0
+2025-04,North,Sales,4000,Product Revenue,1264500.0
+2025-04,North,Sales,4100,Service Revenue,300000.0
+2025-04,North,Operations,5000,Materials,531100.0
+2025-04,North,Operations,5100,Fulfilment & Logistics,125200.0
+2025-04,North,Sales,6000,Salaries & Benefits,120000.0
+2025-04,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-04,North,Operations,6000,Salaries & Benefits,90000.0
+2025-04,North,IT,6000,Salaries & Benefits,70000.0
+2025-04,North,HR,6000,Salaries & Benefits,35000.0
+2025-04,North,Finance,6000,Salaries & Benefits,40000.0
+2025-04,North,Marketing,6100,Marketing & Advertising,87500.0
+2025-04,North,IT,6200,Software & IT,55000.0
+2025-04,North,Sales,6200,Software & IT,12000.0
+2025-04,North,Sales,6300,Travel & Entertainment,30000.0
+2025-04,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-04,North,Operations,6300,Travel & Entertainment,10000.0
+2025-04,North,Operations,6400,Facilities & Rent,45000.0
+2025-04,North,Finance,6400,Facilities & Rent,15000.0
+2025-04,North,Finance,6500,Professional Fees,25000.0
+2025-04,North,HR,6500,Professional Fees,8000.0
+2025-05,North,Sales,4000,Product Revenue,1290300.0
+2025-05,North,Sales,4100,Service Revenue,300000.0
+2025-05,North,Operations,5000,Materials,541900.0
+2025-05,North,Operations,5100,Fulfilment & Logistics,127200.0
+2025-05,North,Sales,6000,Salaries & Benefits,120000.0
+2025-05,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-05,North,Operations,6000,Salaries & Benefits,90000.0
+2025-05,North,IT,6000,Salaries & Benefits,70000.0
+2025-05,North,HR,6000,Salaries & Benefits,35000.0
+2025-05,North,Finance,6000,Salaries & Benefits,40000.0
+2025-05,North,Marketing,6100,Marketing & Advertising,89300.0
+2025-05,North,IT,6200,Software & IT,55000.0
+2025-05,North,Sales,6200,Software & IT,12000.0
+2025-05,North,Sales,6300,Travel & Entertainment,30000.0
+2025-05,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-05,North,Operations,6300,Travel & Entertainment,10000.0
+2025-05,North,Operations,6400,Facilities & Rent,45000.0
+2025-05,North,Finance,6400,Facilities & Rent,15000.0
+2025-05,North,Finance,6500,Professional Fees,25000.0
+2025-05,North,HR,6500,Professional Fees,8000.0
+2025-06,North,Sales,4000,Product Revenue,1290300.0
+2025-06,North,Sales,4100,Service Revenue,300000.0
+2025-06,North,Operations,5000,Materials,541900.0
+2025-06,North,Operations,5100,Fulfilment & Logistics,127200.0
+2025-06,North,Sales,6000,Salaries & Benefits,120000.0
+2025-06,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-06,North,Operations,6000,Salaries & Benefits,90000.0
+2025-06,North,IT,6000,Salaries & Benefits,70000.0
+2025-06,North,HR,6000,Salaries & Benefits,35000.0
+2025-06,North,Finance,6000,Salaries & Benefits,40000.0
+2025-06,North,Marketing,6100,Marketing & Advertising,89300.0
+2025-06,North,IT,6200,Software & IT,55000.0
+2025-06,North,Sales,6200,Software & IT,12000.0
+2025-06,North,Sales,6300,Travel & Entertainment,30000.0
+2025-06,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-06,North,Operations,6300,Travel & Entertainment,10000.0
+2025-06,North,Operations,6400,Facilities & Rent,45000.0
+2025-06,North,Finance,6400,Facilities & Rent,15000.0
+2025-06,North,Finance,6500,Professional Fees,25000.0
+2025-06,North,HR,6500,Professional Fees,8000.0
+2025-07,North,Sales,4000,Product Revenue,1251600.0
+2025-07,North,Sales,4100,Service Revenue,300000.0
+2025-07,North,Operations,5000,Materials,525700.0
+2025-07,North,Operations,5100,Fulfilment & Logistics,124100.0
+2025-07,North,Sales,6000,Salaries & Benefits,120000.0
+2025-07,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-07,North,Operations,6000,Salaries & Benefits,90000.0
+2025-07,North,IT,6000,Salaries & Benefits,70000.0
+2025-07,North,HR,6000,Salaries & Benefits,35000.0
+2025-07,North,Finance,6000,Salaries & Benefits,40000.0
+2025-07,North,Marketing,6100,Marketing & Advertising,86700.0
+2025-07,North,IT,6200,Software & IT,55000.0
+2025-07,North,Sales,6200,Software & IT,12000.0
+2025-07,North,Sales,6300,Travel & Entertainment,30000.0
+2025-07,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-07,North,Operations,6300,Travel & Entertainment,10000.0
+2025-07,North,Operations,6400,Facilities & Rent,45000.0
+2025-07,North,Finance,6400,Facilities & Rent,15000.0
+2025-07,North,Finance,6500,Professional Fees,25000.0
+2025-07,North,HR,6500,Professional Fees,8000.0
+2025-08,North,Sales,4000,Product Revenue,1264500.0
+2025-08,North,Sales,4100,Service Revenue,300000.0
+2025-08,North,Operations,5000,Materials,531100.0
+2025-08,North,Operations,5100,Fulfilment & Logistics,125200.0
+2025-08,North,Sales,6000,Salaries & Benefits,120000.0
+2025-08,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-08,North,Operations,6000,Salaries & Benefits,90000.0
+2025-08,North,IT,6000,Salaries & Benefits,70000.0
+2025-08,North,HR,6000,Salaries & Benefits,35000.0
+2025-08,North,Finance,6000,Salaries & Benefits,40000.0
+2025-08,North,Marketing,6100,Marketing & Advertising,87500.0
+2025-08,North,IT,6200,Software & IT,55000.0
+2025-08,North,Sales,6200,Software & IT,12000.0
+2025-08,North,Sales,6300,Travel & Entertainment,30000.0
+2025-08,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-08,North,Operations,6300,Travel & Entertainment,10000.0
+2025-08,North,Operations,6400,Facilities & Rent,45000.0
+2025-08,North,Finance,6400,Facilities & Rent,15000.0
+2025-08,North,Finance,6500,Professional Fees,25000.0
+2025-08,North,HR,6500,Professional Fees,8000.0
+2025-09,North,Sales,4000,Product Revenue,1316100.0
+2025-09,North,Sales,4100,Service Revenue,300000.0
+2025-09,North,Operations,5000,Materials,552800.0
+2025-09,North,Operations,5100,Fulfilment & Logistics,129300.0
+2025-09,North,Sales,6000,Salaries & Benefits,120000.0
+2025-09,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-09,North,Operations,6000,Salaries & Benefits,90000.0
+2025-09,North,IT,6000,Salaries & Benefits,70000.0
+2025-09,North,HR,6000,Salaries & Benefits,35000.0
+2025-09,North,Finance,6000,Salaries & Benefits,40000.0
+2025-09,North,Marketing,6100,Marketing & Advertising,91100.0
+2025-09,North,IT,6200,Software & IT,55000.0
+2025-09,North,Sales,6200,Software & IT,12000.0
+2025-09,North,Sales,6300,Travel & Entertainment,30000.0
+2025-09,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-09,North,Operations,6300,Travel & Entertainment,10000.0
+2025-09,North,Operations,6400,Facilities & Rent,45000.0
+2025-09,North,Finance,6400,Facilities & Rent,15000.0
+2025-09,North,Finance,6500,Professional Fees,25000.0
+2025-09,North,HR,6500,Professional Fees,8000.0
+2025-10,North,Sales,4000,Product Revenue,1354800.0
+2025-10,North,Sales,4100,Service Revenue,300000.0
+2025-10,North,Operations,5000,Materials,569000.0
+2025-10,North,Operations,5100,Fulfilment & Logistics,132400.0
+2025-10,North,Sales,6000,Salaries & Benefits,120000.0
+2025-10,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-10,North,Operations,6000,Salaries & Benefits,90000.0
+2025-10,North,IT,6000,Salaries & Benefits,70000.0
+2025-10,North,HR,6000,Salaries & Benefits,35000.0
+2025-10,North,Finance,6000,Salaries & Benefits,40000.0
+2025-10,North,Marketing,6100,Marketing & Advertising,93800.0
+2025-10,North,IT,6200,Software & IT,55000.0
+2025-10,North,Sales,6200,Software & IT,12000.0
+2025-10,North,Sales,6300,Travel & Entertainment,30000.0
+2025-10,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-10,North,Operations,6300,Travel & Entertainment,10000.0
+2025-10,North,Operations,6400,Facilities & Rent,45000.0
+2025-10,North,Finance,6400,Facilities & Rent,15000.0
+2025-10,North,Finance,6500,Professional Fees,25000.0
+2025-10,North,HR,6500,Professional Fees,8000.0
+2025-11,North,Sales,4000,Product Revenue,1445200.0
+2025-11,North,Sales,4100,Service Revenue,300000.0
+2025-11,North,Operations,5000,Materials,607000.0
+2025-11,North,Operations,5100,Fulfilment & Logistics,139600.0
+2025-11,North,Sales,6000,Salaries & Benefits,120000.0
+2025-11,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-11,North,Operations,6000,Salaries & Benefits,90000.0
+2025-11,North,IT,6000,Salaries & Benefits,70000.0
+2025-11,North,HR,6000,Salaries & Benefits,35000.0
+2025-11,North,Finance,6000,Salaries & Benefits,40000.0
+2025-11,North,Marketing,6100,Marketing & Advertising,100000.0
+2025-11,North,IT,6200,Software & IT,55000.0
+2025-11,North,Sales,6200,Software & IT,12000.0
+2025-11,North,Sales,6300,Travel & Entertainment,30000.0
+2025-11,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-11,North,Operations,6300,Travel & Entertainment,10000.0
+2025-11,North,Operations,6400,Facilities & Rent,45000.0
+2025-11,North,Finance,6400,Facilities & Rent,15000.0
+2025-11,North,Finance,6500,Professional Fees,25000.0
+2025-11,North,HR,6500,Professional Fees,8000.0
+2025-12,North,Sales,4000,Product Revenue,1548400.0
+2025-12,North,Sales,4100,Service Revenue,300000.0
+2025-12,North,Operations,5000,Materials,650300.0
+2025-12,North,Operations,5100,Fulfilment & Logistics,147900.0
+2025-12,North,Sales,6000,Salaries & Benefits,120000.0
+2025-12,North,Marketing,6000,Salaries & Benefits,60000.0
+2025-12,North,Operations,6000,Salaries & Benefits,90000.0
+2025-12,North,IT,6000,Salaries & Benefits,70000.0
+2025-12,North,HR,6000,Salaries & Benefits,35000.0
+2025-12,North,Finance,6000,Salaries & Benefits,40000.0
+2025-12,North,Marketing,6100,Marketing & Advertising,107200.0
+2025-12,North,IT,6200,Software & IT,55000.0
+2025-12,North,Sales,6200,Software & IT,12000.0
+2025-12,North,Sales,6300,Travel & Entertainment,30000.0
+2025-12,North,Marketing,6300,Travel & Entertainment,8000.0
+2025-12,North,Operations,6300,Travel & Entertainment,10000.0
+2025-12,North,Operations,6400,Facilities & Rent,45000.0
+2025-12,North,Finance,6400,Facilities & Rent,15000.0
+2025-12,North,Finance,6500,Professional Fees,25000.0
+2025-12,North,HR,6500,Professional Fees,8000.0
+2025-01,South,Sales,4000,Product Revenue,929000.0
+2025-01,South,Sales,4100,Service Revenue,240000.0
+2025-01,South,Operations,5000,Materials,390200.0
+2025-01,South,Operations,5100,Fulfilment & Logistics,93500.0
+2025-01,South,Sales,6000,Salaries & Benefits,102000.0
+2025-01,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-01,South,Operations,6000,Salaries & Benefits,76500.0
+2025-01,South,IT,6000,Salaries & Benefits,59500.0
+2025-01,South,HR,6000,Salaries & Benefits,29800.0
+2025-01,South,Finance,6000,Salaries & Benefits,34000.0
+2025-01,South,Marketing,6100,Marketing & Advertising,68300.0
+2025-01,South,IT,6200,Software & IT,46800.0
+2025-01,South,Sales,6200,Software & IT,10200.0
+2025-01,South,Sales,6300,Travel & Entertainment,25500.0
+2025-01,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-01,South,Operations,6300,Travel & Entertainment,8500.0
+2025-01,South,Operations,6400,Facilities & Rent,38200.0
+2025-01,South,Finance,6400,Facilities & Rent,12800.0
+2025-01,South,Finance,6500,Professional Fees,21200.0
+2025-01,South,HR,6500,Professional Fees,6800.0
+2025-02,South,Sales,4000,Product Revenue,949700.0
+2025-02,South,Sales,4100,Service Revenue,240000.0
+2025-02,South,Operations,5000,Materials,398900.0
+2025-02,South,Operations,5100,Fulfilment & Logistics,95200.0
+2025-02,South,Sales,6000,Salaries & Benefits,102000.0
+2025-02,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-02,South,Operations,6000,Salaries & Benefits,76500.0
+2025-02,South,IT,6000,Salaries & Benefits,59500.0
+2025-02,South,HR,6000,Salaries & Benefits,29800.0
+2025-02,South,Finance,6000,Salaries & Benefits,34000.0
+2025-02,South,Marketing,6100,Marketing & Advertising,69900.0
+2025-02,South,IT,6200,Software & IT,46800.0
+2025-02,South,Sales,6200,Software & IT,10200.0
+2025-02,South,Sales,6300,Travel & Entertainment,25500.0
+2025-02,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-02,South,Operations,6300,Travel & Entertainment,8500.0
+2025-02,South,Operations,6400,Facilities & Rent,38200.0
+2025-02,South,Finance,6400,Facilities & Rent,12800.0
+2025-02,South,Finance,6500,Professional Fees,21200.0
+2025-02,South,HR,6500,Professional Fees,6800.0
+2025-03,South,Sales,4000,Product Revenue,980600.0
+2025-03,South,Sales,4100,Service Revenue,240000.0
+2025-03,South,Operations,5000,Materials,411900.0
+2025-03,South,Operations,5100,Fulfilment & Logistics,97600.0
+2025-03,South,Sales,6000,Salaries & Benefits,102000.0
+2025-03,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-03,South,Operations,6000,Salaries & Benefits,76500.0
+2025-03,South,IT,6000,Salaries & Benefits,59500.0
+2025-03,South,HR,6000,Salaries & Benefits,29800.0
+2025-03,South,Finance,6000,Salaries & Benefits,34000.0
+2025-03,South,Marketing,6100,Marketing & Advertising,72100.0
+2025-03,South,IT,6200,Software & IT,46800.0
+2025-03,South,Sales,6200,Software & IT,10200.0
+2025-03,South,Sales,6300,Travel & Entertainment,25500.0
+2025-03,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-03,South,Operations,6300,Travel & Entertainment,8500.0
+2025-03,South,Operations,6400,Facilities & Rent,38200.0
+2025-03,South,Finance,6400,Facilities & Rent,12800.0
+2025-03,South,Finance,6500,Professional Fees,21200.0
+2025-03,South,HR,6500,Professional Fees,6800.0
+2025-04,South,Sales,4000,Product Revenue,1011600.0
+2025-04,South,Sales,4100,Service Revenue,240000.0
+2025-04,South,Operations,5000,Materials,424900.0
+2025-04,South,Operations,5100,Fulfilment & Logistics,100100.0
+2025-04,South,Sales,6000,Salaries & Benefits,102000.0
+2025-04,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-04,South,Operations,6000,Salaries & Benefits,76500.0
+2025-04,South,IT,6000,Salaries & Benefits,59500.0
+2025-04,South,HR,6000,Salaries & Benefits,29800.0
+2025-04,South,Finance,6000,Salaries & Benefits,34000.0
+2025-04,South,Marketing,6100,Marketing & Advertising,74400.0
+2025-04,South,IT,6200,Software & IT,46800.0
+2025-04,South,Sales,6200,Software & IT,10200.0
+2025-04,South,Sales,6300,Travel & Entertainment,25500.0
+2025-04,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-04,South,Operations,6300,Travel & Entertainment,8500.0
+2025-04,South,Operations,6400,Facilities & Rent,38200.0
+2025-04,South,Finance,6400,Facilities & Rent,12800.0
+2025-04,South,Finance,6500,Professional Fees,21200.0
+2025-04,South,HR,6500,Professional Fees,6800.0
+2025-05,South,Sales,4000,Product Revenue,1032300.0
+2025-05,South,Sales,4100,Service Revenue,240000.0
+2025-05,South,Operations,5000,Materials,433600.0
+2025-05,South,Operations,5100,Fulfilment & Logistics,101800.0
+2025-05,South,Sales,6000,Salaries & Benefits,102000.0
+2025-05,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-05,South,Operations,6000,Salaries & Benefits,76500.0
+2025-05,South,IT,6000,Salaries & Benefits,59500.0
+2025-05,South,HR,6000,Salaries & Benefits,29800.0
+2025-05,South,Finance,6000,Salaries & Benefits,34000.0
+2025-05,South,Marketing,6100,Marketing & Advertising,75900.0
+2025-05,South,IT,6200,Software & IT,46800.0
+2025-05,South,Sales,6200,Software & IT,10200.0
+2025-05,South,Sales,6300,Travel & Entertainment,25500.0
+2025-05,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-05,South,Operations,6300,Travel & Entertainment,8500.0
+2025-05,South,Operations,6400,Facilities & Rent,38200.0
+2025-05,South,Finance,6400,Facilities & Rent,12800.0
+2025-05,South,Finance,6500,Professional Fees,21200.0
+2025-05,South,HR,6500,Professional Fees,6800.0
+2025-06,South,Sales,4000,Product Revenue,1032300.0
+2025-06,South,Sales,4100,Service Revenue,240000.0
+2025-06,South,Operations,5000,Materials,433600.0
+2025-06,South,Operations,5100,Fulfilment & Logistics,101800.0
+2025-06,South,Sales,6000,Salaries & Benefits,102000.0
+2025-06,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-06,South,Operations,6000,Salaries & Benefits,76500.0
+2025-06,South,IT,6000,Salaries & Benefits,59500.0
+2025-06,South,HR,6000,Salaries & Benefits,29800.0
+2025-06,South,Finance,6000,Salaries & Benefits,34000.0
+2025-06,South,Marketing,6100,Marketing & Advertising,75900.0
+2025-06,South,IT,6200,Software & IT,46800.0
+2025-06,South,Sales,6200,Software & IT,10200.0
+2025-06,South,Sales,6300,Travel & Entertainment,25500.0
+2025-06,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-06,South,Operations,6300,Travel & Entertainment,8500.0
+2025-06,South,Operations,6400,Facilities & Rent,38200.0
+2025-06,South,Finance,6400,Facilities & Rent,12800.0
+2025-06,South,Finance,6500,Professional Fees,21200.0
+2025-06,South,HR,6500,Professional Fees,6800.0
+2025-07,South,Sales,4000,Product Revenue,1001300.0
+2025-07,South,Sales,4100,Service Revenue,240000.0
+2025-07,South,Operations,5000,Materials,420500.0
+2025-07,South,Operations,5100,Fulfilment & Logistics,99300.0
+2025-07,South,Sales,6000,Salaries & Benefits,102000.0
+2025-07,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-07,South,Operations,6000,Salaries & Benefits,76500.0
+2025-07,South,IT,6000,Salaries & Benefits,59500.0
+2025-07,South,HR,6000,Salaries & Benefits,29800.0
+2025-07,South,Finance,6000,Salaries & Benefits,34000.0
+2025-07,South,Marketing,6100,Marketing & Advertising,73700.0
+2025-07,South,IT,6200,Software & IT,46800.0
+2025-07,South,Sales,6200,Software & IT,10200.0
+2025-07,South,Sales,6300,Travel & Entertainment,25500.0
+2025-07,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-07,South,Operations,6300,Travel & Entertainment,8500.0
+2025-07,South,Operations,6400,Facilities & Rent,38200.0
+2025-07,South,Finance,6400,Facilities & Rent,12800.0
+2025-07,South,Finance,6500,Professional Fees,21200.0
+2025-07,South,HR,6500,Professional Fees,6800.0
+2025-08,South,Sales,4000,Product Revenue,1011600.0
+2025-08,South,Sales,4100,Service Revenue,240000.0
+2025-08,South,Operations,5000,Materials,424900.0
+2025-08,South,Operations,5100,Fulfilment & Logistics,100100.0
+2025-08,South,Sales,6000,Salaries & Benefits,102000.0
+2025-08,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-08,South,Operations,6000,Salaries & Benefits,76500.0
+2025-08,South,IT,6000,Salaries & Benefits,59500.0
+2025-08,South,HR,6000,Salaries & Benefits,29800.0
+2025-08,South,Finance,6000,Salaries & Benefits,34000.0
+2025-08,South,Marketing,6100,Marketing & Advertising,74400.0
+2025-08,South,IT,6200,Software & IT,46800.0
+2025-08,South,Sales,6200,Software & IT,10200.0
+2025-08,South,Sales,6300,Travel & Entertainment,25500.0
+2025-08,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-08,South,Operations,6300,Travel & Entertainment,8500.0
+2025-08,South,Operations,6400,Facilities & Rent,38200.0
+2025-08,South,Finance,6400,Facilities & Rent,12800.0
+2025-08,South,Finance,6500,Professional Fees,21200.0
+2025-08,South,HR,6500,Professional Fees,6800.0
+2025-09,South,Sales,4000,Product Revenue,1052900.0
+2025-09,South,Sales,4100,Service Revenue,240000.0
+2025-09,South,Operations,5000,Materials,442200.0
+2025-09,South,Operations,5100,Fulfilment & Logistics,103400.0
+2025-09,South,Sales,6000,Salaries & Benefits,102000.0
+2025-09,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-09,South,Operations,6000,Salaries & Benefits,76500.0
+2025-09,South,IT,6000,Salaries & Benefits,59500.0
+2025-09,South,HR,6000,Salaries & Benefits,29800.0
+2025-09,South,Finance,6000,Salaries & Benefits,34000.0
+2025-09,South,Marketing,6100,Marketing & Advertising,77400.0
+2025-09,South,IT,6200,Software & IT,46800.0
+2025-09,South,Sales,6200,Software & IT,10200.0
+2025-09,South,Sales,6300,Travel & Entertainment,25500.0
+2025-09,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-09,South,Operations,6300,Travel & Entertainment,8500.0
+2025-09,South,Operations,6400,Facilities & Rent,38200.0
+2025-09,South,Finance,6400,Facilities & Rent,12800.0
+2025-09,South,Finance,6500,Professional Fees,21200.0
+2025-09,South,HR,6500,Professional Fees,6800.0
+2025-10,South,Sales,4000,Product Revenue,1083900.0
+2025-10,South,Sales,4100,Service Revenue,240000.0
+2025-10,South,Operations,5000,Materials,455200.0
+2025-10,South,Operations,5100,Fulfilment & Logistics,105900.0
+2025-10,South,Sales,6000,Salaries & Benefits,102000.0
+2025-10,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-10,South,Operations,6000,Salaries & Benefits,76500.0
+2025-10,South,IT,6000,Salaries & Benefits,59500.0
+2025-10,South,HR,6000,Salaries & Benefits,29800.0
+2025-10,South,Finance,6000,Salaries & Benefits,34000.0
+2025-10,South,Marketing,6100,Marketing & Advertising,79700.0
+2025-10,South,IT,6200,Software & IT,46800.0
+2025-10,South,Sales,6200,Software & IT,10200.0
+2025-10,South,Sales,6300,Travel & Entertainment,25500.0
+2025-10,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-10,South,Operations,6300,Travel & Entertainment,8500.0
+2025-10,South,Operations,6400,Facilities & Rent,38200.0
+2025-10,South,Finance,6400,Facilities & Rent,12800.0
+2025-10,South,Finance,6500,Professional Fees,21200.0
+2025-10,South,HR,6500,Professional Fees,6800.0
+2025-11,South,Sales,4000,Product Revenue,1156100.0
+2025-11,South,Sales,4100,Service Revenue,240000.0
+2025-11,South,Operations,5000,Materials,485600.0
+2025-11,South,Operations,5100,Fulfilment & Logistics,111700.0
+2025-11,South,Sales,6000,Salaries & Benefits,102000.0
+2025-11,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-11,South,Operations,6000,Salaries & Benefits,76500.0
+2025-11,South,IT,6000,Salaries & Benefits,59500.0
+2025-11,South,HR,6000,Salaries & Benefits,29800.0
+2025-11,South,Finance,6000,Salaries & Benefits,34000.0
+2025-11,South,Marketing,6100,Marketing & Advertising,85000.0
+2025-11,South,IT,6200,Software & IT,46800.0
+2025-11,South,Sales,6200,Software & IT,10200.0
+2025-11,South,Sales,6300,Travel & Entertainment,25500.0
+2025-11,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-11,South,Operations,6300,Travel & Entertainment,8500.0
+2025-11,South,Operations,6400,Facilities & Rent,38200.0
+2025-11,South,Finance,6400,Facilities & Rent,12800.0
+2025-11,South,Finance,6500,Professional Fees,21200.0
+2025-11,South,HR,6500,Professional Fees,6800.0
+2025-12,South,Sales,4000,Product Revenue,1238700.0
+2025-12,South,Sales,4100,Service Revenue,240000.0
+2025-12,South,Operations,5000,Materials,520300.0
+2025-12,South,Operations,5100,Fulfilment & Logistics,118300.0
+2025-12,South,Sales,6000,Salaries & Benefits,102000.0
+2025-12,South,Marketing,6000,Salaries & Benefits,51000.0
+2025-12,South,Operations,6000,Salaries & Benefits,76500.0
+2025-12,South,IT,6000,Salaries & Benefits,59500.0
+2025-12,South,HR,6000,Salaries & Benefits,29800.0
+2025-12,South,Finance,6000,Salaries & Benefits,34000.0
+2025-12,South,Marketing,6100,Marketing & Advertising,91100.0
+2025-12,South,IT,6200,Software & IT,46800.0
+2025-12,South,Sales,6200,Software & IT,10200.0
+2025-12,South,Sales,6300,Travel & Entertainment,25500.0
+2025-12,South,Marketing,6300,Travel & Entertainment,6800.0
+2025-12,South,Operations,6300,Travel & Entertainment,8500.0
+2025-12,South,Operations,6400,Facilities & Rent,38200.0
+2025-12,South,Finance,6400,Facilities & Rent,12800.0
+2025-12,South,Finance,6500,Professional Fees,21200.0
+2025-12,South,HR,6500,Professional Fees,6800.0
+2025-01,East,Sales,4000,Product Revenue,1393500.0
+2025-01,East,Sales,4100,Service Revenue,360000.0
+2025-01,East,Operations,5000,Materials,585300.0
+2025-01,East,Operations,5100,Fulfilment & Logistics,140300.0
+2025-01,East,Sales,6000,Salaries & Benefits,132000.0
+2025-01,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-01,East,Operations,6000,Salaries & Benefits,99000.0
+2025-01,East,IT,6000,Salaries & Benefits,77000.0
+2025-01,East,HR,6000,Salaries & Benefits,38500.0
+2025-01,East,Finance,6000,Salaries & Benefits,44000.0
+2025-01,East,Marketing,6100,Marketing & Advertising,88400.0
+2025-01,East,IT,6200,Software & IT,60500.0
+2025-01,East,Sales,6200,Software & IT,13200.0
+2025-01,East,Sales,6300,Travel & Entertainment,33000.0
+2025-01,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-01,East,Operations,6300,Travel & Entertainment,11000.0
+2025-01,East,Operations,6400,Facilities & Rent,49500.0
+2025-01,East,Finance,6400,Facilities & Rent,16500.0
+2025-01,East,Finance,6500,Professional Fees,27500.0
+2025-01,East,HR,6500,Professional Fees,8800.0
+2025-02,East,Sales,4000,Product Revenue,1424500.0
+2025-02,East,Sales,4100,Service Revenue,360000.0
+2025-02,East,Operations,5000,Materials,598300.0
+2025-02,East,Operations,5100,Fulfilment & Logistics,142800.0
+2025-02,East,Sales,6000,Salaries & Benefits,132000.0
+2025-02,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-02,East,Operations,6000,Salaries & Benefits,99000.0
+2025-02,East,IT,6000,Salaries & Benefits,77000.0
+2025-02,East,HR,6000,Salaries & Benefits,38500.0
+2025-02,East,Finance,6000,Salaries & Benefits,44000.0
+2025-02,East,Marketing,6100,Marketing & Advertising,90400.0
+2025-02,East,IT,6200,Software & IT,60500.0
+2025-02,East,Sales,6200,Software & IT,13200.0
+2025-02,East,Sales,6300,Travel & Entertainment,33000.0
+2025-02,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-02,East,Operations,6300,Travel & Entertainment,11000.0
+2025-02,East,Operations,6400,Facilities & Rent,49500.0
+2025-02,East,Finance,6400,Facilities & Rent,16500.0
+2025-02,East,Finance,6500,Professional Fees,27500.0
+2025-02,East,HR,6500,Professional Fees,8800.0
+2025-03,East,Sales,4000,Product Revenue,1471000.0
+2025-03,East,Sales,4100,Service Revenue,360000.0
+2025-03,East,Operations,5000,Materials,617800.0
+2025-03,East,Operations,5100,Fulfilment & Logistics,146500.0
+2025-03,East,Sales,6000,Salaries & Benefits,132000.0
+2025-03,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-03,East,Operations,6000,Salaries & Benefits,99000.0
+2025-03,East,IT,6000,Salaries & Benefits,77000.0
+2025-03,East,HR,6000,Salaries & Benefits,38500.0
+2025-03,East,Finance,6000,Salaries & Benefits,44000.0
+2025-03,East,Marketing,6100,Marketing & Advertising,93300.0
+2025-03,East,IT,6200,Software & IT,60500.0
+2025-03,East,Sales,6200,Software & IT,13200.0
+2025-03,East,Sales,6300,Travel & Entertainment,33000.0
+2025-03,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-03,East,Operations,6300,Travel & Entertainment,11000.0
+2025-03,East,Operations,6400,Facilities & Rent,49500.0
+2025-03,East,Finance,6400,Facilities & Rent,16500.0
+2025-03,East,Finance,6500,Professional Fees,27500.0
+2025-03,East,HR,6500,Professional Fees,8800.0
+2025-04,East,Sales,4000,Product Revenue,1517400.0
+2025-04,East,Sales,4100,Service Revenue,360000.0
+2025-04,East,Operations,5000,Materials,637300.0
+2025-04,East,Operations,5100,Fulfilment & Logistics,150200.0
+2025-04,East,Sales,6000,Salaries & Benefits,132000.0
+2025-04,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-04,East,Operations,6000,Salaries & Benefits,99000.0
+2025-04,East,IT,6000,Salaries & Benefits,77000.0
+2025-04,East,HR,6000,Salaries & Benefits,38500.0
+2025-04,East,Finance,6000,Salaries & Benefits,44000.0
+2025-04,East,Marketing,6100,Marketing & Advertising,96300.0
+2025-04,East,IT,6200,Software & IT,60500.0
+2025-04,East,Sales,6200,Software & IT,13200.0
+2025-04,East,Sales,6300,Travel & Entertainment,33000.0
+2025-04,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-04,East,Operations,6300,Travel & Entertainment,11000.0
+2025-04,East,Operations,6400,Facilities & Rent,49500.0
+2025-04,East,Finance,6400,Facilities & Rent,16500.0
+2025-04,East,Finance,6500,Professional Fees,27500.0
+2025-04,East,HR,6500,Professional Fees,8800.0
+2025-05,East,Sales,4000,Product Revenue,1548400.0
+2025-05,East,Sales,4100,Service Revenue,360000.0
+2025-05,East,Operations,5000,Materials,650300.0
+2025-05,East,Operations,5100,Fulfilment & Logistics,152700.0
+2025-05,East,Sales,6000,Salaries & Benefits,132000.0
+2025-05,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-05,East,Operations,6000,Salaries & Benefits,99000.0
+2025-05,East,IT,6000,Salaries & Benefits,77000.0
+2025-05,East,HR,6000,Salaries & Benefits,38500.0
+2025-05,East,Finance,6000,Salaries & Benefits,44000.0
+2025-05,East,Marketing,6100,Marketing & Advertising,98300.0
+2025-05,East,IT,6200,Software & IT,60500.0
+2025-05,East,Sales,6200,Software & IT,13200.0
+2025-05,East,Sales,6300,Travel & Entertainment,33000.0
+2025-05,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-05,East,Operations,6300,Travel & Entertainment,11000.0
+2025-05,East,Operations,6400,Facilities & Rent,49500.0
+2025-05,East,Finance,6400,Facilities & Rent,16500.0
+2025-05,East,Finance,6500,Professional Fees,27500.0
+2025-05,East,HR,6500,Professional Fees,8800.0
+2025-06,East,Sales,4000,Product Revenue,1548400.0
+2025-06,East,Sales,4100,Service Revenue,360000.0
+2025-06,East,Operations,5000,Materials,650300.0
+2025-06,East,Operations,5100,Fulfilment & Logistics,152700.0
+2025-06,East,Sales,6000,Salaries & Benefits,132000.0
+2025-06,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-06,East,Operations,6000,Salaries & Benefits,99000.0
+2025-06,East,IT,6000,Salaries & Benefits,77000.0
+2025-06,East,HR,6000,Salaries & Benefits,38500.0
+2025-06,East,Finance,6000,Salaries & Benefits,44000.0
+2025-06,East,Marketing,6100,Marketing & Advertising,98300.0
+2025-06,East,IT,6200,Software & IT,60500.0
+2025-06,East,Sales,6200,Software & IT,13200.0
+2025-06,East,Sales,6300,Travel & Entertainment,33000.0
+2025-06,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-06,East,Operations,6300,Travel & Entertainment,11000.0
+2025-06,East,Operations,6400,Facilities & Rent,49500.0
+2025-06,East,Finance,6400,Facilities & Rent,16500.0
+2025-06,East,Finance,6500,Professional Fees,27500.0
+2025-06,East,HR,6500,Professional Fees,8800.0
+2025-07,East,Sales,4000,Product Revenue,1501900.0
+2025-07,East,Sales,4100,Service Revenue,360000.0
+2025-07,East,Operations,5000,Materials,630800.0
+2025-07,East,Operations,5100,Fulfilment & Logistics,149000.0
+2025-07,East,Sales,6000,Salaries & Benefits,132000.0
+2025-07,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-07,East,Operations,6000,Salaries & Benefits,99000.0
+2025-07,East,IT,6000,Salaries & Benefits,77000.0
+2025-07,East,HR,6000,Salaries & Benefits,38500.0
+2025-07,East,Finance,6000,Salaries & Benefits,44000.0
+2025-07,East,Marketing,6100,Marketing & Advertising,95300.0
+2025-07,East,IT,6200,Software & IT,60500.0
+2025-07,East,Sales,6200,Software & IT,13200.0
+2025-07,East,Sales,6300,Travel & Entertainment,33000.0
+2025-07,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-07,East,Operations,6300,Travel & Entertainment,11000.0
+2025-07,East,Operations,6400,Facilities & Rent,49500.0
+2025-07,East,Finance,6400,Facilities & Rent,16500.0
+2025-07,East,Finance,6500,Professional Fees,27500.0
+2025-07,East,HR,6500,Professional Fees,8800.0
+2025-08,East,Sales,4000,Product Revenue,1517400.0
+2025-08,East,Sales,4100,Service Revenue,360000.0
+2025-08,East,Operations,5000,Materials,637300.0
+2025-08,East,Operations,5100,Fulfilment & Logistics,150200.0
+2025-08,East,Sales,6000,Salaries & Benefits,132000.0
+2025-08,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-08,East,Operations,6000,Salaries & Benefits,99000.0
+2025-08,East,IT,6000,Salaries & Benefits,77000.0
+2025-08,East,HR,6000,Salaries & Benefits,38500.0
+2025-08,East,Finance,6000,Salaries & Benefits,44000.0
+2025-08,East,Marketing,6100,Marketing & Advertising,96300.0
+2025-08,East,IT,6200,Software & IT,60500.0
+2025-08,East,Sales,6200,Software & IT,13200.0
+2025-08,East,Sales,6300,Travel & Entertainment,33000.0
+2025-08,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-08,East,Operations,6300,Travel & Entertainment,11000.0
+2025-08,East,Operations,6400,Facilities & Rent,49500.0
+2025-08,East,Finance,6400,Facilities & Rent,16500.0
+2025-08,East,Finance,6500,Professional Fees,27500.0
+2025-08,East,HR,6500,Professional Fees,8800.0
+2025-09,East,Sales,4000,Product Revenue,1579400.0
+2025-09,East,Sales,4100,Service Revenue,360000.0
+2025-09,East,Operations,5000,Materials,663300.0
+2025-09,East,Operations,5100,Fulfilment & Logistics,155200.0
+2025-09,East,Sales,6000,Salaries & Benefits,132000.0
+2025-09,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-09,East,Operations,6000,Salaries & Benefits,99000.0
+2025-09,East,IT,6000,Salaries & Benefits,77000.0
+2025-09,East,HR,6000,Salaries & Benefits,38500.0
+2025-09,East,Finance,6000,Salaries & Benefits,44000.0
+2025-09,East,Marketing,6100,Marketing & Advertising,100200.0
+2025-09,East,IT,6200,Software & IT,60500.0
+2025-09,East,Sales,6200,Software & IT,13200.0
+2025-09,East,Sales,6300,Travel & Entertainment,33000.0
+2025-09,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-09,East,Operations,6300,Travel & Entertainment,11000.0
+2025-09,East,Operations,6400,Facilities & Rent,49500.0
+2025-09,East,Finance,6400,Facilities & Rent,16500.0
+2025-09,East,Finance,6500,Professional Fees,27500.0
+2025-09,East,HR,6500,Professional Fees,8800.0
+2025-10,East,Sales,4000,Product Revenue,1625800.0
+2025-10,East,Sales,4100,Service Revenue,360000.0
+2025-10,East,Operations,5000,Materials,682800.0
+2025-10,East,Operations,5100,Fulfilment & Logistics,158900.0
+2025-10,East,Sales,6000,Salaries & Benefits,132000.0
+2025-10,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-10,East,Operations,6000,Salaries & Benefits,99000.0
+2025-10,East,IT,6000,Salaries & Benefits,77000.0
+2025-10,East,HR,6000,Salaries & Benefits,38500.0
+2025-10,East,Finance,6000,Salaries & Benefits,44000.0
+2025-10,East,Marketing,6100,Marketing & Advertising,103200.0
+2025-10,East,IT,6200,Software & IT,60500.0
+2025-10,East,Sales,6200,Software & IT,13200.0
+2025-10,East,Sales,6300,Travel & Entertainment,33000.0
+2025-10,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-10,East,Operations,6300,Travel & Entertainment,11000.0
+2025-10,East,Operations,6400,Facilities & Rent,49500.0
+2025-10,East,Finance,6400,Facilities & Rent,16500.0
+2025-10,East,Finance,6500,Professional Fees,27500.0
+2025-10,East,HR,6500,Professional Fees,8800.0
+2025-11,East,Sales,4000,Product Revenue,1734200.0
+2025-11,East,Sales,4100,Service Revenue,360000.0
+2025-11,East,Operations,5000,Materials,728400.0
+2025-11,East,Operations,5100,Fulfilment & Logistics,167500.0
+2025-11,East,Sales,6000,Salaries & Benefits,132000.0
+2025-11,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-11,East,Operations,6000,Salaries & Benefits,99000.0
+2025-11,East,IT,6000,Salaries & Benefits,77000.0
+2025-11,East,HR,6000,Salaries & Benefits,38500.0
+2025-11,East,Finance,6000,Salaries & Benefits,44000.0
+2025-11,East,Marketing,6100,Marketing & Advertising,110100.0
+2025-11,East,IT,6200,Software & IT,60500.0
+2025-11,East,Sales,6200,Software & IT,13200.0
+2025-11,East,Sales,6300,Travel & Entertainment,33000.0
+2025-11,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-11,East,Operations,6300,Travel & Entertainment,11000.0
+2025-11,East,Operations,6400,Facilities & Rent,49500.0
+2025-11,East,Finance,6400,Facilities & Rent,16500.0
+2025-11,East,Finance,6500,Professional Fees,27500.0
+2025-11,East,HR,6500,Professional Fees,8800.0
+2025-12,East,Sales,4000,Product Revenue,1858100.0
+2025-12,East,Sales,4100,Service Revenue,360000.0
+2025-12,East,Operations,5000,Materials,780400.0
+2025-12,East,Operations,5100,Fulfilment & Logistics,177400.0
+2025-12,East,Sales,6000,Salaries & Benefits,132000.0
+2025-12,East,Marketing,6000,Salaries & Benefits,66000.0
+2025-12,East,Operations,6000,Salaries & Benefits,99000.0
+2025-12,East,IT,6000,Salaries & Benefits,77000.0
+2025-12,East,HR,6000,Salaries & Benefits,38500.0
+2025-12,East,Finance,6000,Salaries & Benefits,44000.0
+2025-12,East,Marketing,6100,Marketing & Advertising,117900.0
+2025-12,East,IT,6200,Software & IT,60500.0
+2025-12,East,Sales,6200,Software & IT,13200.0
+2025-12,East,Sales,6300,Travel & Entertainment,33000.0
+2025-12,East,Marketing,6300,Travel & Entertainment,8800.0
+2025-12,East,Operations,6300,Travel & Entertainment,11000.0
+2025-12,East,Operations,6400,Facilities & Rent,49500.0
+2025-12,East,Finance,6400,Facilities & Rent,16500.0
+2025-12,East,Finance,6500,Professional Fees,27500.0
+2025-12,East,HR,6500,Professional Fees,8800.0
+2025-01,West,Sales,4000,Product Revenue,1277400.0
+2025-01,West,Sales,4100,Service Revenue,330000.0
+2025-01,West,Operations,5000,Materials,536500.0
+2025-01,West,Operations,5100,Fulfilment & Logistics,128600.0
+2025-01,West,Sales,6000,Salaries & Benefits,120000.0
+2025-01,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-01,West,Operations,6000,Salaries & Benefits,90000.0
+2025-01,West,IT,6000,Salaries & Benefits,70000.0
+2025-01,West,HR,6000,Salaries & Benefits,35000.0
+2025-01,West,Finance,6000,Salaries & Benefits,40000.0
+2025-01,West,Marketing,6100,Marketing & Advertising,80400.0
+2025-01,West,IT,6200,Software & IT,55000.0
+2025-01,West,Sales,6200,Software & IT,12000.0
+2025-01,West,Sales,6300,Travel & Entertainment,30000.0
+2025-01,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-01,West,Operations,6300,Travel & Entertainment,10000.0
+2025-01,West,Operations,6400,Facilities & Rent,45000.0
+2025-01,West,Finance,6400,Facilities & Rent,15000.0
+2025-01,West,Finance,6500,Professional Fees,25000.0
+2025-01,West,HR,6500,Professional Fees,8000.0
+2025-02,West,Sales,4000,Product Revenue,1305800.0
+2025-02,West,Sales,4100,Service Revenue,330000.0
+2025-02,West,Operations,5000,Materials,548400.0
+2025-02,West,Operations,5100,Fulfilment & Logistics,130900.0
+2025-02,West,Sales,6000,Salaries & Benefits,120000.0
+2025-02,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-02,West,Operations,6000,Salaries & Benefits,90000.0
+2025-02,West,IT,6000,Salaries & Benefits,70000.0
+2025-02,West,HR,6000,Salaries & Benefits,35000.0
+2025-02,West,Finance,6000,Salaries & Benefits,40000.0
+2025-02,West,Marketing,6100,Marketing & Advertising,82200.0
+2025-02,West,IT,6200,Software & IT,55000.0
+2025-02,West,Sales,6200,Software & IT,12000.0
+2025-02,West,Sales,6300,Travel & Entertainment,30000.0
+2025-02,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-02,West,Operations,6300,Travel & Entertainment,10000.0
+2025-02,West,Operations,6400,Facilities & Rent,45000.0
+2025-02,West,Finance,6400,Facilities & Rent,15000.0
+2025-02,West,Finance,6500,Professional Fees,25000.0
+2025-02,West,HR,6500,Professional Fees,8000.0
+2025-03,West,Sales,4000,Product Revenue,1348400.0
+2025-03,West,Sales,4100,Service Revenue,330000.0
+2025-03,West,Operations,5000,Materials,566300.0
+2025-03,West,Operations,5100,Fulfilment & Logistics,134300.0
+2025-03,West,Sales,6000,Salaries & Benefits,120000.0
+2025-03,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-03,West,Operations,6000,Salaries & Benefits,90000.0
+2025-03,West,IT,6000,Salaries & Benefits,70000.0
+2025-03,West,HR,6000,Salaries & Benefits,35000.0
+2025-03,West,Finance,6000,Salaries & Benefits,40000.0
+2025-03,West,Marketing,6100,Marketing & Advertising,84900.0
+2025-03,West,IT,6200,Software & IT,55000.0
+2025-03,West,Sales,6200,Software & IT,12000.0
+2025-03,West,Sales,6300,Travel & Entertainment,30000.0
+2025-03,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-03,West,Operations,6300,Travel & Entertainment,10000.0
+2025-03,West,Operations,6400,Facilities & Rent,45000.0
+2025-03,West,Finance,6400,Facilities & Rent,15000.0
+2025-03,West,Finance,6500,Professional Fees,25000.0
+2025-03,West,HR,6500,Professional Fees,8000.0
+2025-04,West,Sales,4000,Product Revenue,1391000.0
+2025-04,West,Sales,4100,Service Revenue,330000.0
+2025-04,West,Operations,5000,Materials,584200.0
+2025-04,West,Operations,5100,Fulfilment & Logistics,137700.0
+2025-04,West,Sales,6000,Salaries & Benefits,120000.0
+2025-04,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-04,West,Operations,6000,Salaries & Benefits,90000.0
+2025-04,West,IT,6000,Salaries & Benefits,70000.0
+2025-04,West,HR,6000,Salaries & Benefits,35000.0
+2025-04,West,Finance,6000,Salaries & Benefits,40000.0
+2025-04,West,Marketing,6100,Marketing & Advertising,87500.0
+2025-04,West,IT,6200,Software & IT,55000.0
+2025-04,West,Sales,6200,Software & IT,12000.0
+2025-04,West,Sales,6300,Travel & Entertainment,30000.0
+2025-04,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-04,West,Operations,6300,Travel & Entertainment,10000.0
+2025-04,West,Operations,6400,Facilities & Rent,45000.0
+2025-04,West,Finance,6400,Facilities & Rent,15000.0
+2025-04,West,Finance,6500,Professional Fees,25000.0
+2025-04,West,HR,6500,Professional Fees,8000.0
+2025-05,West,Sales,4000,Product Revenue,1419400.0
+2025-05,West,Sales,4100,Service Revenue,330000.0
+2025-05,West,Operations,5000,Materials,596100.0
+2025-05,West,Operations,5100,Fulfilment & Logistics,140000.0
+2025-05,West,Sales,6000,Salaries & Benefits,120000.0
+2025-05,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-05,West,Operations,6000,Salaries & Benefits,90000.0
+2025-05,West,IT,6000,Salaries & Benefits,70000.0
+2025-05,West,HR,6000,Salaries & Benefits,35000.0
+2025-05,West,Finance,6000,Salaries & Benefits,40000.0
+2025-05,West,Marketing,6100,Marketing & Advertising,89300.0
+2025-05,West,IT,6200,Software & IT,55000.0
+2025-05,West,Sales,6200,Software & IT,12000.0
+2025-05,West,Sales,6300,Travel & Entertainment,30000.0
+2025-05,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-05,West,Operations,6300,Travel & Entertainment,10000.0
+2025-05,West,Operations,6400,Facilities & Rent,45000.0
+2025-05,West,Finance,6400,Facilities & Rent,15000.0
+2025-05,West,Finance,6500,Professional Fees,25000.0
+2025-05,West,HR,6500,Professional Fees,8000.0
+2025-06,West,Sales,4000,Product Revenue,1419400.0
+2025-06,West,Sales,4100,Service Revenue,330000.0
+2025-06,West,Operations,5000,Materials,596100.0
+2025-06,West,Operations,5100,Fulfilment & Logistics,140000.0
+2025-06,West,Sales,6000,Salaries & Benefits,120000.0
+2025-06,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-06,West,Operations,6000,Salaries & Benefits,90000.0
+2025-06,West,IT,6000,Salaries & Benefits,70000.0
+2025-06,West,HR,6000,Salaries & Benefits,35000.0
+2025-06,West,Finance,6000,Salaries & Benefits,40000.0
+2025-06,West,Marketing,6100,Marketing & Advertising,89300.0
+2025-06,West,IT,6200,Software & IT,55000.0
+2025-06,West,Sales,6200,Software & IT,12000.0
+2025-06,West,Sales,6300,Travel & Entertainment,30000.0
+2025-06,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-06,West,Operations,6300,Travel & Entertainment,10000.0
+2025-06,West,Operations,6400,Facilities & Rent,45000.0
+2025-06,West,Finance,6400,Facilities & Rent,15000.0
+2025-06,West,Finance,6500,Professional Fees,25000.0
+2025-06,West,HR,6500,Professional Fees,8000.0
+2025-07,West,Sales,4000,Product Revenue,1376800.0
+2025-07,West,Sales,4100,Service Revenue,330000.0
+2025-07,West,Operations,5000,Materials,578300.0
+2025-07,West,Operations,5100,Fulfilment & Logistics,136500.0
+2025-07,West,Sales,6000,Salaries & Benefits,120000.0
+2025-07,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-07,West,Operations,6000,Salaries & Benefits,90000.0
+2025-07,West,IT,6000,Salaries & Benefits,70000.0
+2025-07,West,HR,6000,Salaries & Benefits,35000.0
+2025-07,West,Finance,6000,Salaries & Benefits,40000.0
+2025-07,West,Marketing,6100,Marketing & Advertising,86700.0
+2025-07,West,IT,6200,Software & IT,55000.0
+2025-07,West,Sales,6200,Software & IT,12000.0
+2025-07,West,Sales,6300,Travel & Entertainment,30000.0
+2025-07,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-07,West,Operations,6300,Travel & Entertainment,10000.0
+2025-07,West,Operations,6400,Facilities & Rent,45000.0
+2025-07,West,Finance,6400,Facilities & Rent,15000.0
+2025-07,West,Finance,6500,Professional Fees,25000.0
+2025-07,West,HR,6500,Professional Fees,8000.0
+2025-08,West,Sales,4000,Product Revenue,1391000.0
+2025-08,West,Sales,4100,Service Revenue,330000.0
+2025-08,West,Operations,5000,Materials,584200.0
+2025-08,West,Operations,5100,Fulfilment & Logistics,137700.0
+2025-08,West,Sales,6000,Salaries & Benefits,120000.0
+2025-08,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-08,West,Operations,6000,Salaries & Benefits,90000.0
+2025-08,West,IT,6000,Salaries & Benefits,70000.0
+2025-08,West,HR,6000,Salaries & Benefits,35000.0
+2025-08,West,Finance,6000,Salaries & Benefits,40000.0
+2025-08,West,Marketing,6100,Marketing & Advertising,87500.0
+2025-08,West,IT,6200,Software & IT,55000.0
+2025-08,West,Sales,6200,Software & IT,12000.0
+2025-08,West,Sales,6300,Travel & Entertainment,30000.0
+2025-08,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-08,West,Operations,6300,Travel & Entertainment,10000.0
+2025-08,West,Operations,6400,Facilities & Rent,45000.0
+2025-08,West,Finance,6400,Facilities & Rent,15000.0
+2025-08,West,Finance,6500,Professional Fees,25000.0
+2025-08,West,HR,6500,Professional Fees,8000.0
+2025-09,West,Sales,4000,Product Revenue,1447700.0
+2025-09,West,Sales,4100,Service Revenue,330000.0
+2025-09,West,Operations,5000,Materials,608000.0
+2025-09,West,Operations,5100,Fulfilment & Logistics,142200.0
+2025-09,West,Sales,6000,Salaries & Benefits,120000.0
+2025-09,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-09,West,Operations,6000,Salaries & Benefits,90000.0
+2025-09,West,IT,6000,Salaries & Benefits,70000.0
+2025-09,West,HR,6000,Salaries & Benefits,35000.0
+2025-09,West,Finance,6000,Salaries & Benefits,40000.0
+2025-09,West,Marketing,6100,Marketing & Advertising,91100.0
+2025-09,West,IT,6200,Software & IT,55000.0
+2025-09,West,Sales,6200,Software & IT,12000.0
+2025-09,West,Sales,6300,Travel & Entertainment,30000.0
+2025-09,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-09,West,Operations,6300,Travel & Entertainment,10000.0
+2025-09,West,Operations,6400,Facilities & Rent,45000.0
+2025-09,West,Finance,6400,Facilities & Rent,15000.0
+2025-09,West,Finance,6500,Professional Fees,25000.0
+2025-09,West,HR,6500,Professional Fees,8000.0
+2025-10,West,Sales,4000,Product Revenue,1490300.0
+2025-10,West,Sales,4100,Service Revenue,330000.0
+2025-10,West,Operations,5000,Materials,625900.0
+2025-10,West,Operations,5100,Fulfilment & Logistics,145600.0
+2025-10,West,Sales,6000,Salaries & Benefits,120000.0
+2025-10,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-10,West,Operations,6000,Salaries & Benefits,90000.0
+2025-10,West,IT,6000,Salaries & Benefits,70000.0
+2025-10,West,HR,6000,Salaries & Benefits,35000.0
+2025-10,West,Finance,6000,Salaries & Benefits,40000.0
+2025-10,West,Marketing,6100,Marketing & Advertising,93800.0
+2025-10,West,IT,6200,Software & IT,55000.0
+2025-10,West,Sales,6200,Software & IT,12000.0
+2025-10,West,Sales,6300,Travel & Entertainment,30000.0
+2025-10,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-10,West,Operations,6300,Travel & Entertainment,10000.0
+2025-10,West,Operations,6400,Facilities & Rent,45000.0
+2025-10,West,Finance,6400,Facilities & Rent,15000.0
+2025-10,West,Finance,6500,Professional Fees,25000.0
+2025-10,West,HR,6500,Professional Fees,8000.0
+2025-11,West,Sales,4000,Product Revenue,1589700.0
+2025-11,West,Sales,4100,Service Revenue,330000.0
+2025-11,West,Operations,5000,Materials,667700.0
+2025-11,West,Operations,5100,Fulfilment & Logistics,153600.0
+2025-11,West,Sales,6000,Salaries & Benefits,120000.0
+2025-11,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-11,West,Operations,6000,Salaries & Benefits,90000.0
+2025-11,West,IT,6000,Salaries & Benefits,70000.0
+2025-11,West,HR,6000,Salaries & Benefits,35000.0
+2025-11,West,Finance,6000,Salaries & Benefits,40000.0
+2025-11,West,Marketing,6100,Marketing & Advertising,100000.0
+2025-11,West,IT,6200,Software & IT,55000.0
+2025-11,West,Sales,6200,Software & IT,12000.0
+2025-11,West,Sales,6300,Travel & Entertainment,30000.0
+2025-11,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-11,West,Operations,6300,Travel & Entertainment,10000.0
+2025-11,West,Operations,6400,Facilities & Rent,45000.0
+2025-11,West,Finance,6400,Facilities & Rent,15000.0
+2025-11,West,Finance,6500,Professional Fees,25000.0
+2025-11,West,HR,6500,Professional Fees,8000.0
+2025-12,West,Sales,4000,Product Revenue,1703200.0
+2025-12,West,Sales,4100,Service Revenue,330000.0
+2025-12,West,Operations,5000,Materials,715300.0
+2025-12,West,Operations,5100,Fulfilment & Logistics,162700.0
+2025-12,West,Sales,6000,Salaries & Benefits,120000.0
+2025-12,West,Marketing,6000,Salaries & Benefits,60000.0
+2025-12,West,Operations,6000,Salaries & Benefits,90000.0
+2025-12,West,IT,6000,Salaries & Benefits,70000.0
+2025-12,West,HR,6000,Salaries & Benefits,35000.0
+2025-12,West,Finance,6000,Salaries & Benefits,40000.0
+2025-12,West,Marketing,6100,Marketing & Advertising,107200.0
+2025-12,West,IT,6200,Software & IT,55000.0
+2025-12,West,Sales,6200,Software & IT,12000.0
+2025-12,West,Sales,6300,Travel & Entertainment,30000.0
+2025-12,West,Marketing,6300,Travel & Entertainment,8000.0
+2025-12,West,Operations,6300,Travel & Entertainment,10000.0
+2025-12,West,Operations,6400,Facilities & Rent,45000.0
+2025-12,West,Finance,6400,Facilities & Rent,15000.0
+2025-12,West,Finance,6500,Professional Fees,25000.0
+2025-12,West,HR,6500,Professional Fees,8000.0
